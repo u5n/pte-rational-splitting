@@ -1,0 +1,20 @@
+\paragraph{Variant: two arbitrary moving algebraic factors.}
+Under the same joint low-genus hypothesis one may drop the assumption that a factor of $P$ is linear in $t$. Let $C_1$ be any moving factor's smooth projective normalization, $k_1=\deg(x_1:C_1\to\mathbb P^1)$, and $R_1=\sum_{v:x_1(v)=\infty}\operatorname{ord}_v(1/t_1)$. Then
+\[
+      nk_1\le R_1\deg\delta+4k_1\deg_t Q,\qquad R_1\le\deg t_1.
+\]
+Work over the algebraic closure. For each moving factor of $Q$ of root curve $C_2$, with multiplicity, consider every normalized component $D$ of $C_1\times_x C_2$. Write $a_i=\deg(D\to C_i)$. Both $t_i^*\theta$ on $C_i$ have no zeros and polar degree $4-4g_i$. On $D$ the ratio of their pullbacks has pole degree at most
+\[
+    a_1(4-4g_1)+a_2(4-4g_2)+4g_D-4\le 4a_1a_2.
+\]
+Indeed the two projections generate the function field of $D$, so the Castelnuovo--Severi inequality \cite[Theorem~3.11.3]{Stichtenoth} bounds its genus by $a_1g_1+a_2g_2+(a_1-1)(a_2-1)$. Equivalently, on $C_1\times C_2$ compare the arithmetic genus of its image $D$ with the divisor class of bidegrees $a_1,a_2$; the Hodge index theorem bounds the self-intersection by $2a_1a_2$. This step does not assume $D$ itself has low genus. The local comparison at places above $x=\infty$ now bounds $\sum_D\sum_v\operatorname{ord}_v(1/t_1-1/t_2)$ by $k_2 R_1+4k_1k_2$, where $k_2=\deg x_2$: here $\sum_D a_1=k_2$, $\sum_D a_2=k_1$ and $\sum_Da_1a_2\le k_1k_2$. Both parameters have a pole there by monicity, and the maps cannot agree identically since $\delta\ne0$. As before, if any local contact has positive excess, the differential ratio on that component is not identically one and each positive excess is paid for by a zero of its difference from one.
+ 
+Finally take the norm identity on $C_1$ itself: over its function field the product over all $t_2$-branches, with multiplicity, of $(1/t_1-1/t_2)$ equals $(1/t_1)^{\deg_t Q}Q(x_1,t_1)/Q(x_1,0)$. The numerator evaluation is $-\delta(t_1)$; the monic denominator has total pole degree $nk_1$ over $x=\infty$. Summing the orders there (geometric residue degrees one) yields $(\deg_t Q)R_1+nk_1-(\deg\delta)R_1$. The preceding upper bound, summed over all moving factors, proves the claim. In particular on any polynomial family with nonzero constant gap and infinitely many proper rational split fibres, both parameter degrees are at least $\lceil n/4\rceil$ whenever the respective opposite rows move.
+
+\paragraph{A degree bound for all polynomial parameter paths.}
+Suppose $\delta\ne0$ and $P,Q$ are not both stationary; both may have arbitrary fixed factors and repeated factors. On the common low-genus normal cover, every inertia index over the parameter line is at most six in genus zero (finite rational rotations have orders $1,2,3,4,6$; reflections have order two) and at most two in genus one. These bounds also hold on each intermediate root curve. The number of geometric places above $x_1=\infty$ is at most $k_1$, so $R_1\le m k_1$ with $m=6$, or $m=2$ in genus one. If both rows move, apply the inequality with each choice of the first row. If just one moves, choose it first; the empty product for a stationary opposite row gives exactly $nk_1=R_1\deg\delta$. We obtain, in all cases with infinitely many completely rationally split parameters,
+\[
+ n\le m\deg (P-Q)+4\min(\deg_t P,\deg_t Q)
+ \le(m+4)\max(\deg_t P,\deg_t Q).
+\]
+A common nonzero constant gap gives the sharper $n\le4\min(\deg_t P,\deg_t Q)$. No bound for the height of an isolated rational fibre follows. The two-stationary case must be excluded since it simply repeats the same pair.

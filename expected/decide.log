@@ -1,0 +1,10 @@
+PYTHAGOREAN (True, ('Pythagorean', 7, 1, -25, 22, 25, 144))
+PYTHAGOREAN (True, ('Pythagorean', 7, 1, -169, 166, 169, 3600))
+PYTHAGOREAN (True, ('Pythagorean', 7, 1, -169/49, 22/49, 169/49, 3600/2401))
+changing base and direction (True, ('Pythagorean', 0, -1/2, 25/2, -15/2, 25, 144))
+DICKSON (True, ('single_Dickson', 0, 1))
+DICKSON (True, ('single_Dickson', 0, 3))
+DICKSON (True, ('single_Dickson', 0, 4))
+nonsplit single (False, 'fixed_row_not_split')
+exceptional (False, 'fixed_factor_not_split')
+PASS

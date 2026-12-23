@@ -1,0 +1,7 @@
+quartic noncoincidence and all fixed factors checked
+quartic binary branch divisors incl. leading-zero locus checked
+quartic critical values: (-(3*r + 1)/(16*r**2), -1/(4*(r - 1))) (-(3*r - 4)/(16*(r - 1)**2), -1/(4*r)) unequal sums for all r real other than 0,1
+quintic coefficients: X^4 b*(3*b + 1)/3 X^2 (27*b**2 - 9*b - 1)/(27*b) coprime numerators
+quartic obstructor y²=x³+x²+x has 8 points mod 5
+quartic obstructor y²=x³+x²+x has 8 points mod 7
+PASS

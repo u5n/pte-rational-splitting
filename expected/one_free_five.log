@@ -1,0 +1,15 @@
+d= 1 repeated content -4
+b power 13 values at 1,-1: 1 -1
+b**2 + 11*b - 1 power 1 values at 1,-1: 11 -11
+d= 1 two-torsion content -4
+b power 14 values at 1,-1: 1 -1
+b**2 + 1 power 1 values at 1,-1: 2 2
+d= 2 repeated content -17179869184
+b power 65 values at 1,-1: 1 -1
+b**14 - 93*b**13 - 14*b**12 + 14958*b**11 + 489769*b**10 - 6007979*b**9 + 2587300*b**8 + 113667764*b**7 - 2587300*b**6 - 6007979*b**5 - 489769*b**4 + 14958*b**3 + 14*b**2 - 93*b - 1 power 1 values at 1,-1: 101681536 -101681536
+d= 2 two-torsion content -1024
+b power 48 values at 1,-1: 1 -1
+b**2 - 11*b - 1 power 2 values at 1,-1: -11 11
+b**8 - 152*b**7 + 5552*b**6 + 519*b**5 - 279*b**4 - 519*b**3 + 5552*b**2 + 152*b + 1 power 1 values at 1,-1: 10827 10827
+r=2 polynomial: b**2*z**2 - b + z*(b**2 - b) remainder: b*z**2 - z/b + b**(-2) det: -b*(b**2 - b + 1)
+true quartic control roots checked symbolically; gap -(u - 1)*(u + 1)*(2*u - 1)*(2*u + 1)/(4*u**2) PASS

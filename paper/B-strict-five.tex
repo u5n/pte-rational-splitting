@@ -1,0 +1,22 @@
+\subsection{Two unmarked quintics}
+No rational genus-zero group has order divisible by five. In genus one $|T|$ is either five or ten. If it is ten, $T$ is cyclic and both point stabilizers, of order four, contain its unique translation involution, contrary to joint faithfulness. Thus $G$ is dihedral of order ten and $h=2$. Both stabilizers are reflections, conjugate in $G$; the corresponding middle rational function fields are therefore isomorphic over the target and over $\mathbb Q$. In particular $g=f\circ M$ for $M\in\mathrm{PGL}_2(\mathbb Q)$. Equal directions give excess five. In the other nonconstant cases $r\le2$; $r=1$ would give $2h\ge5m$ by the inverse-coordinate bound. Hence $r=2,k=3$ and there is a common improper polynomial $Z$.
+
+The transformation $M$ preserves the degree-five zero divisor of $Z$, which has at least three geometric support points because local degrees are at most two. Its order is finite, say $d\le6$. For homogeneous forms of degree five and a matrix lift of $M$ write $Z\circ M=\chi Z$. The equality of maps gives $A\circ M=\chi B$, whence $A\circ M-\chi A$ is a nonzero multiple of $Y^5$. Iteration yields a linear relation with all nonzero weights among $(Y\circ M^j)^5$, $0\le j<d$; the accumulated scalar cancels since the same scalar acts on $Z$. If $M$ does not fix infinity, these linear forms are projectively distinct: an elliptic real element of order at least three acts freely on the real circle, and an involution not fixing infinity gives two points. At most six distinct fifth powers are independent by Vandermonde. Thus $M$ fixes infinity; it is a rational affine reflection. In its centered coordinate $Z$ is odd and the cubic $A$ is odd plus a constant, since the cubic directions have the same leading coefficient and constant difference. The center is the mean, with multiplicities, of the three finite poles.
+
+The fiber at target infinity has ramification $(1,2,2)$. Its unique simple source point is rational, and its unique, ramified preimage in $Y\to Y/H_f$ is rational as well: the composite inertia has order two there. Choose this latter point as elliptic origin. The source quotient is now by $\{\pm1\}$ and the target by the rational translations of order five and $\{\pm1\}$. The other pole selected as source infinity arises from a rational point $P_0$ of order five: it is the image of the chosen origin under one nonzero kernel translation, up to sign. The remaining double pole comes from $2P_0$.
+
+Put the pointed curve in Tate normal form
+\[
+ y^2+(1-b)xy-by=x^3-bx^2,\qquad P_0=(0,0).
+\]
+For completeness, translate the point and its tangent to the origin and horizontal axis; scale to make $a_2=a_3=-b$ (neither vanishes at an ordinary point of order five), and write $a_1=1-c$. Then $2P_0=(b,bc)$ and $3P_0$ has abscissa $c$, so $3P_0=-2P_0$ gives $c=b$. In the source coordinate $X=1/x$, the finite poles are $0$ and $1/b$ (double). Thus the forced reflection center is $m=2/(3b)$.
+Center the coordinate by subtracting this $m$ from $1/x$; write it again as $X$. The monic denominator of the normalized quotient abscissa is $D=(X+m)(X+m-1/b)^2$. Its quadratic coefficient is zero by centering. The coefficients of degrees four and two in the numerator $N$ are, respectively,
+\[
+     [X^4]N=\frac{b(3b+1)}3,\qquad [X^2]N=\frac{27b^2-9b-1}{27b}.
+\]
+For a direct calculation put $F(x)=4x^3+((1-b)^2-4b)x^2-2b(1-b)x+b^2$. The abscissa descended to the degree-five quotient is
+\[
+ x+\sum_{h=0,b}\left(\frac{F(x)+F(h)}{2(x-h)^2}
+          -\frac{(1-b)^2-4b}{2}-2x-4h\right).
+\]
+Indeed each parenthesis is $x(P+R)+x(P-R)-2x(R)$ from the chord law in the completed-square model with $x(R)=h$. Substitution $x=1/(X+m)$ and multiplication by $D$ give the two displayed coefficients. With the prescribed pole at target infinity, any other target abscissa differs by an affine change; its level numerator is a nonzero scalar multiple of $N-cD$. Neither of the two coefficients changes upon subtracting $cD$. They cannot both vanish: $b\ne0$, and at $b=-1/3$ the second coefficient equals $-5/9$. This contradicts the required odd level polynomial. The identity is also checked in \texttt{short\_peer\_replay.py}.

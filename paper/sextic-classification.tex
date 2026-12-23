@@ -1,0 +1,91 @@
+% Input in the body; requires amsmath and amssymb. Append sextic-kernel-appendix.tex separately.
+\section{The threshold case: a classification of sextic coefficient lines}
+\label{sec:b6-rational-classification}
+
+Let \(P,Q\in\mathbb Q[x]\) be monic sextics, and let \(A,B\) have degree less than six. Assume \(P-Q,A-B\in\mathbb Q\) and \((A,B)\ne(0,0)\). A parameter \(t\in\mathbb Q\) is \emph{proper split} if \(P+tA\ne Q+tB\) and both polynomials split over \(\mathbb Q\), with multiplicities allowed. The following classifies infinitude of such parameters; it does not decide existence of an isolated parameter.
+
+\paragraph{Sextic classification.}
+If both rows move, the set of proper split parameters is infinite if and only if, up to interchanging the rows, a common rational translation of \(x\), and a rational affine reparametrization of \(t\), the two rows are
+\begin{equation}\label{eq:b6-pyth}
+ (x^2-c^2)(x^4-tx^2+a^2b^2),\qquad
+ (x^2-a^2)(x^2-b^2)(x^2-t)
+\end{equation}
+for \(a,b,c\in\mathbb Q^\times\) with \(a^2+b^2=c^2\). If one row is constant, infinitude holds if and only if the fixed row splits and, after centering, has the form \(x^6-6d x^4+9d^2x^2+h\) with \(d\in\mathbb Q_{>0}\). Both tests are effective over \(\mathbb Q\); in particular, neither requires a rank oracle. We prove necessity as well as sufficiency for both normal forms.
+
+\paragraph{The common normal cover and the contact at infinity.}
+Cancel the fixed factors in the two rational functions \(f=-P/A\), \(g=-Q/B\) when their rows move. Infinitely many ordinary split fibres give infinitely many rational points on the smooth projective common arithmetic normal cover \(Y\): simple roots lift simultaneously over \(\mathbb Q[[t-t_0]]\), so the compositum of the splitting fields has a rational place over \(t_0\). In particular its field of constants is \(\mathbb Q\). The deck transformations are defined over \(\mathbb Q\), and by Faltings \(Y\) has genus zero or one. In genus zero \(Y=\mathbb P^1_{\mathbb Q}\) and its deck group preserves a conjugate nonreal pair: normalize representatives to absolute determinant one and average a positive definite real form. Thus it is cyclic or dihedral, with rotation orders \(1,2,3,4,6\) (use the rational number \(2+\zeta+\zeta^{-1}\)). In genus one the action on invariant differentials is by rational roots of unity, hence by signs. Inertia has order at most two, and Riemann--Hurwitz gives four branch values, each of index two.
+
+For clarity, recall the contact bound used below. The square of an invariant differential in genus one, or \((dz/z)^2\) with the two preserved points at \(0,\infty\) in genus zero, descends to a quadratic differential \(\theta\) on the target. Both source pullbacks have no zeros and total polar degree four, with pole orders at most two, by the local pullback formula \(j(s+2)-2\). At a common point assume \(w(f)=a z^r+\cdots\), \(w(g)-w(f)=c z^e+\cdots\) with \(e>r\), \(ac\ne0\). If \(s=\operatorname{ord}_w\theta\), the first nonconstant term of \(g^*\theta/f^*\theta\) is
+\((2e/r+s)(c/a)z^{e-r}\), which is nonzero. Its degree is at most four. When \(r\ge3\), inertia contains a rotation of order at least three and fixes a preserved point, giving both source differentials a common double pole. The degree bound is then two.
+
+If \(A=B\), either all fibres are improper or \(e-r=6\) at infinity, which is impossible. For \(A-B\ne0\) shift to the common row \(Z\) at the unique improper parameter, so \(f=-Z/A\), \(g=-Z/B\) and \(A,B\) are coprime. If \(k=\deg A=\deg B>0\), comparison of reciprocals gives \(r=6-k,e=6\). The preceding bounds and absence of inertia divisible by five leave only \((k,r)=(2,4),(4,2)\).
+
+If \(r=4\), the normal cover is rational and has rotation group of order four. The cycles of a generator of this normal cyclic group on either transitive intermediate coset space all have the same length. Since one cycle has length four, each intermediate has degree four and both functions are polynomials. The cyclic case would put the real point at infinity at a nonreal rotation-fixed point. The group is therefore dihedral, and both stabilizers are reflections. In coordinates \(z\mapsto \zeta_4 z,\ z\mapsto1/z\), a reflection quotient is \(z+b/z\), \(b^4=1\), and the common target quotient is \(z^4+z^{-4}\). Thus, after sending the common finite critical values to \(\pm1\), the two functions are \(\pm T_4(a_i x+b_i)\). These coefficients can be taken real: each polynomial has a simple totally real fibre, hence all its critical points and critical values are real. Their two highest coefficients agree by \(e-r=2\), so the evenness of \(T_4\) makes the polynomials equal, a contradiction.
+
+If the two directions are distinct nonzero constants, the same argument with six in place of four gives two sextic Chebyshev maps with the same two finite critical values. The nonidentity proportionality \(g=(A/B)f\) permutes these values; it interchanges them. After one target change the maps are opposites. In a simple totally real common fibre the twelve roots, after subtracting their common rational centre, have the form \(d\cos(\phi+j\pi/6)\), \(0\le j<12\), \(d\ne0\). The two neighbours of each term sum to \(\sqrt3\) times that term, precluding simultaneous rationality.
+
+\paragraph{The saturated quartic contact is not rational.}
+Suppose \(r=2,k=4\). The ratio \(g^*\theta/f^*\theta\) takes the value one to order four at infinity. The two polar divisors must therefore be disjoint, and neither has a pole at infinity. Write the two differentials as \(c\,dx^2/U\), \(c\,dx^2/V\) for monic quartics \(U,V\); necessarily \(U-V\in\mathbb Q^\times\) if these quartics are rational, and in any event the difference is a nonzero constant.
+
+In genus zero, an intermediate stabilizer consisting of rotations produces two conjugate nonreal double poles. Its quartic is the square of a monic irreducible real quadratic. A stabilizer containing a reflection instead identifies the preserved pair to a single real double pole; the remaining two poles are simple and real, since reflection-fixed points are real. Two squares cannot differ by a nonzero constant. The first and second types cannot coexist: the square of a positive real quadratic has its only real stationary point at its minimum, whose remaining two roots at that level are nonreal. Finally, suppose both quartics have type \((2,1,1)\) with all roots real. The two double roots lie at different levels of one monic quartic and have opposite second-derivative signs. Indeed, there are two minima flanking a maximum; the lower minimum level cannot contain two further simple real roots, and equal minima do not have the stated multiplicities. At the double poles the Laurent coefficients \(2c/U''\), \(2c/V''\) therefore have negative ratio. But the two double poles of \((dz/z)^2\) have equal Laurent coefficients, and pullback multiplies a double-pole coefficient by a positive square of a local degree. This excludes the last genus-zero case.
+
+\paragraph{An arithmetic normalization in genus one.}
+The shared branch set consists of \(\infty\) and three finite branch values forming a Galois-stable divisor over $\mathbb Q$ \(s_i\). Use a common rational target change to give \(f,g\) leading term \(x^2\), and set \(\eta(t)=4\prod_{i=1}^3(t-s_i)\). For \(f_1=f,f_2=g\), put \(U_i=\eta(f_i)/(f'_i)^2\). At a finite point over the four marked values this has a simple zero if the point is unramified, and order zero if doubly ramified; elsewhere it is regular and nonzero. Its leading term is \(x^4\). By the same contact argument applied to \(dt^2/\eta(t)\), \(U_1-U_2\) is a nonzero constant. One common rational translation gives
+\[
+ U_i=x^4+p x^2+q x+r_i,\qquad r_1\ne r_2 .
+\]
+Write \(E_i:y^2=U_i(x)\), with \(+\infty\), specified by \(y\sim x^2\), as origin, and \(T_i=-\infty\) for the other point above infinity. The map
+\[
+ \Phi_i:E_i\longrightarrow E_D:\ v^2=\eta(t),\qquad
+ (x,y)\longmapsto (f_i(x),f'_i(x)y)
+\]
+is an isogeny of degree \(\deg f_i\le6\), mapping both points at infinity to the origin. Set
+\(u=2(y+x^2)+p,\ v_1=2ux+q\). Then
+\begin{equation}\label{eq:b6-source}
+ v_1^2=u^3+\alpha u^2+\beta_i u+\gamma^2,\quad
+ \alpha=-2p,\quad \beta_i=p^2-4r_i,\quad \gamma=q,\quad du/v_1=dx/y.
+\end{equation}
+Here \(T_i=(0,-\gamma)\). Both maps preserve the same differential: \(dt/(2v)\) pulls back to \(dx/(2y)\). On the common target set \(U_D=4t+h,V_D=4v\), choosing the same rational \(h\) to make \(a_2=\alpha\). These are normalized isogenies with common \(a_1=a_3=0,a_2=\alpha\). A Weierstrass change preserving these three coefficients and the invariant differential is the identity. In particular, the two normalized quotient coefficients \(a_4,a_6\) must \emph{both agree}, not merely their \(j\)-invariants.
+
+Let \(K_i=\ker\Phi_i\). If \(\gamma\ne0\), the rational point \(T_i\) is not 2-torsion. At an ordinary split value \(t\), if \(\eta(t)\) were a nonsquare, a Galois element negating its square root would carry every preimage of \((t,\sqrt{\eta(t)})\) to its hyperelliptic conjugate \(T_i-P\), since its \(x\)-coordinate is rational. On all differences, hence all of \(K_i\), this is negation, impossible for the rational \(T_i\in K_i\). Thus \(\eta(t)\) is a square; the preimages have rational ordinates \(\sqrt{\eta(t)}/f'_i(x)\). It follows that \(K_i\) consists of rational points. When \(\gamma=0\) only Galois stability of each kernel will be used.
+
+Appendix~\ref{app:b6-small-kernels} compares the normalized quotient coefficients for these marked groups of order at most six. Its finite calculation gives the following two conclusions: no pairing with \(\beta_1\ne\beta_2\) exists when \(\gamma\ne0\); when \(\gamma=0\), any surviving pair has degrees two and four. In the latter case \((x,y)\mapsto(-x,y)\) on each quartic fixes \(+\infty\) and acts by minus one on differentials, hence is negation. It intertwines the two negations through \(\Phi_i\), so \(f\) and \(g\) are even in the \emph{same} source coordinate.
+
+\paragraph{The remaining two maps.}
+The degree-two map is a polynomial, since its pole at infinity has order two; one target translation gives \(g=x^2\). The even degree-four map, with \(f-g\) of order \(x^{-2}\) at infinity, must be
+\begin{equation}\label{eq:b6-maps}
+ f=x^2+\frac{K}{x^2-L},\qquad K\in\mathbb Q^\times,\quad L\in\mathbb Q.
+\end{equation}
+If \(L\ne0\), its branch values are \(\infty,-K/L,L+2\sqrt K,L-2\sqrt K\). A collision among the last three forces \(K=L^2\), producing local degree four at zero and so is excluded. Since \(g\) also branches at zero, the common four-point branch set forces \(K=L^2/4\).
+
+In this exceptional case a common ordinary split value \(t=w^2\) gives squares \(u^2,v^2\), the two roots in \(x^2\) for \(f(x)=w^2\). With \(r=(u^2-L/2)/w\), one has \(r^2=u^2-L\) and \(v^2=L+L^2/(4r^2)\). Hence \(a=u/r,\ b=2rv/L\) satisfy \((a^2-1)(b^2-1)=4\). The points
+\[
+ (X,Y)=\bigl(a^2,a(a^2-1)b\bigr)
+ \quad\text{lie on}\quad E:Y^2=X(X-1)(X+3).
+\]
+Infinitely many \(t\)'s would give infinitely many \(X\)'s, since \(r^2=L/(X-1)\) determines \(t\). However \(E\) has rank zero by ordinary 2-isogeny descent. The square-class images on \(E\) and its dual \(Y^2=X^3-4X^2+16X\) have product of sizes \(2^{2+\operatorname{rank} E}\). The first lies in \(\{\pm1,\pm3\}\); on the dual \(X>0\) for \(X\ne0\), so the second lies in \(\{1,2\}\). Class \(2\) would require \(N^2=2U^4-4U^2V^2+8V^4\) in coprime integers \(U,V\). For odd \(U\) the right side is \(2\) or \(6\bmod 8\); for even \(U\) it is \(8\bmod 16\). Thus \(L\ne0\) is impossible under infinitude.
+
+For \(L=0\), let \(s\) be the unique improper parameter in the present target coordinate. The fixed factors \(U,V\) in degrees two and four are coprime and monic. At \(s\),
+\[
+ U(x)(x^4-sx^2+K)=V(x)(x^2-s).
+\]
+Consequently \(U=x^2-s,\ V=x^4-sx^2+K\). Both split if any proper parameter splits, so \(s=c^2=a^2+b^2\), \(K=a^2b^2\) with \(abc\ne0\). This proves necessity of \eqref{eq:b6-pyth}.
+
+Conversely, take positive legs \(a,b\), hypotenuse \(c\), and \(N=ab/2\). The point
+\((N(c+a)/b,\,2N^2(c+a)/b^2)\) on \(E_N:Y^2=X^3-N^2X\) is nontorsion. For completeness, at every good \(p\equiv3\bmod4\), \(\#E_N(\mathbb F_p)=p+1\), by pairing \(X,-X\). For odd prime \(\ell\), choose such a \(p\equiv1\bmod\ell\) by Dirichlet to exclude rational \(\ell\)-torsion by reduction. Taking \(p\equiv3\bmod8\) bounds the 2-primary subgroup by four; the four rational 2-torsion points are already present. The multiples of the displayed point now give triangles
+\[
+ (u,v,w)=((X^2-N^2)/Y,\ 2NX/Y,\ (X^2+N^2)/Y).
+\]
+They yield infinitely many distinct \(t=w^2\) in \eqref{eq:b6-pyth}, since \(w^2\) is a nonconstant rational function, \(uv=ab\), and \(u^2+v^2=w^2\).
+
+\paragraph{One fixed row and the actual decision test.}
+With one row fixed the moving row differs from it by an additive scalar. The degree-six local index at infinity again forces a dihedral normal cover and a sextic Chebyshev polynomial. As in the two-constant-direction case it is real after centering. Monicity identifies its translate with \(D_6(x,d)+h'\), where \(D_6=x^6-6d x^4+9d^2x^2-2d^3\), \(d>0\) rational by the \(x^4\)-coefficient. Conversely the six roots of a totally real fibre, including an endpoint fibre, have the form
+\[
+ \pm u,\quad \pm(u+3v)/2,\quad \pm(u-3v)/2,\qquad u^2+3v^2=4d .
+\]
+This follows by putting \(u=2\sqrt d\cos\phi,\ v=2\sqrt{d/3}\sin\phi\) and rotating by \(j\pi/3\). A completely rational fixed row therefore gives a rational point on the displayed smooth conic, even at an endpoint. Its rational parametrization supplies infinitely many split levels.
+
+For two moving rows, check \(A-B\ne0,\deg A=4\), cancel the fixed factors at the improper parameter, and check that these factors split. Compute the two reduced maps. They must have degrees \(2,4\); normalize the quadratic polynomial to \(x^2\) by a rational source translation and common target affine change. Then test whether \(x^2(f-x^2)\) is a nonzero constant. The proof shows that these rational operations and polynomial factorizations decide infinitude. The fixed factors already provide a nondegenerate triangle, so no congruent-number test remains.
+
+\paragraph{Comparison with the single-map classification.}
+Pakovich, \emph{On rational functions whose normalization has genus zero or one}, arXiv:1609.03482v3, Theorems 1.1, 1.2 and 5.1, treats individual complex maps and the corresponding elliptic diagrams. In particular his Theorem 5.2, items 1 and 8, already lists \(z^2\) and \((z^2+z^{-2})/2\) as maps between orbifolds of signature \((2,2,2,2)\). The argument above neither asserts novelty of these maps nor infers joint splitting from that classification. It uses simultaneous normalization on one target, contact in one source coordinate, rational splitting of both fibres, and the fixed factors of the original pencils.

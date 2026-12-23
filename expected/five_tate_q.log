@@ -1,0 +1,3 @@
+necessary origin -(3*b + 1)/(6*b)
+quotient (X**5 - 4*X**3 - 5*X**2 + 42*X + 17)/(9*(X - 2)*(X + 1)**2)
+even X² coefficient survives every target translation

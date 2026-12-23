@@ -1,0 +1,10 @@
+delta (d + e - 1)*(2*d - 2*e + p + 2)/2
+discriminants 64*d*(d + e - 1)**2 64*e*(d + e - 1)**2
+base 0 (4*(d + e - 1)**2, 16*(e - 1)**2)
+base -4 (16*(d - 1)**2, 4*(d + e - 1)**2)
+base -2*d + 2*e - 2 ((d**2 - 2*d*e - 2*d + e**2 - 2*e + 1)**2, (d**2 - 2*d*e - 2*d + e**2 - 2*e + 1)**2)
+d=e=1 (p + 2)*(p + 4) -(p + 4)*(7*p - 4)/4 p*(p + 2) -p*(7*p + 32)/4
+quarter-node pure fourth-power difference -r*(r - 1)
+Chebyshev -1 quadratic residual -(t**4 - t**2 + 1)/(t**2 + 1)
+Chebyshev 1 quadratic residual (t - 1)*(t + 1)*(t**4 + 3*t**2 + 1)/(t**4 + 1)
+N4 independent normal-form and node PASS

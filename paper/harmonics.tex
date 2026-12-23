@@ -1,0 +1,129 @@
+\subsection{Rotation orbits at infinity and the critical degree}
+\begin{theorem}\label{th:rotation}
+Let $P,Q\in\Q[t,x]$ be monic in $x$ of degree $n$, with
+$P-Q=\delta(t)\ne0$ and $k=\max(\deg_t P,\deg_t Q)\ge1$.
+If infinitely many rational parameters split both rows over $\Q$, then
+\[
+       n\le\min\{6k+1,\ 6\deg\delta+4\min(\deg_t P,\deg_t Q)\}.
+\]
+If $k\ge2$ and $n=6k+1$, both parameter degrees and $\deg\delta$
+equal $k$, each row has precisely one fixed root counted with
+multiplicity, and for a constant $b\in\Q$ one has
+\[
+                         Q(t,b+x)=-P(t,b-x).
+\]
+Thus in the absence of this reflection $n\le6k$ for $k\ge2$.
+\end{theorem}
+\begin{proof}
+Let $Y$ be the smooth projective curve of the joint splitting field
+over $\Q(t)$. To construct it, retain each distinct generic factor
+only once. Discard the finitely many specializations at poles,
+collisions of distinct roots or branch values. At an ordinary split
+parameter the simple roots of the squarefree part lift into
+$\Q[[t-t_0]]$. This gives a rational place of the splitting field,
+so its constant field is $\Q$. The extension is regular over $\Q$,
+and the arithmetic deck group acts over $\Q$ and is unchanged by
+base extension to $\overline{\Q}$. As in Proposition~\ref{pr:contact},
+infinitely many such points give genus zero or one. In all subsequent
+counts we restore the original multiplicities.
+
+Write $m$ for the inertia order over infinity and $d=\deg\delta$.
+The preceding correspondence bound uses only inertia over infinity
+in $R_1$, so gives $n\le md+4\min(\deg_t P,\deg_t Q)$.
+This proves the second bound, and gives $n\le6k$ if $m\le2$.
+At a point over infinity the sum of the root pole orders of a row,
+regular roots counted with order zero, equals $m$ times that row's
+parameter degree. In fact the minimum coefficient valuation is additive
+on products, by reduction after dividing each factor by a coefficient
+of minimum valuation. Apply this to the monic linear factors.
+At a finite parameter no root has a pole by integrality.
+
+Assume $m>2$. Then $Y\simeq\PP^1_{\Q}$. In the invariant positive
+form description of Proposition~\ref{pr:contact}, an element of order
+greater than two is a rotation. Its two fixed points are nonreal and
+quadratic conjugate, being the eigenlines of a rational matrix.
+Both lie over infinity since the fibre is rational as a divisor.
+Their stabilizer is the full rotation subgroup. The fibre is one
+geometric orbit, so there is an element interchanging them and the
+group is dihedral of order $2m$, with $m\in\{3,4,6\}$. For a rational
+coordinate $y$ and these two points $\rho,\bar\rho$ put
+$z=(y-\rho)/(y-\bar\rho)$. Conjugation takes $z$ to $1/z$ and a
+generator of inertia acts by $z\mapsto\zeta z$. All labelled roots
+are functions over $\Q$ on $Y$ and have poles only at this pair.
+Thus in the \emph{same} coordinate each is a Laurent polynomial
+over $\Q(\rho)$, with opposite coefficients conjugate. The multiplier
+$\zeta$ belongs to this field.
+
+Choose a root of largest pole order $S\ge1$, interchanging rows
+if necessary. Its product of differences from the opposite roots is
+$\pm\delta(t)$, of pole order $md$. Orders can fall below $S$ only
+for matches of the leading coefficient. Each match saves at most $S$
+since a nonzero Laurent polynomial with the stated symmetry cannot
+vanish at infinity. A leading coefficient of order $S$ occurs at most
+$k\gcd(m,S)/S$ times in the opposite row: rotation produces
+$m/\gcd(m,S)$ different coefficients with equal multiplicities and
+the pole budget is at most $mk$. Hence
+\begin{equation}\label{eq:rotbudget}
+                      nS\le md+k\gcd(m,S).
+\end{equation}
+
+Suppose $n>6k$. For $S\ge2$ the right side gives
+$n\le6k/S+k\le4k$. For $S=1$ and $m\le4$ it gives $n\le5k$.
+Thus $S=1,m=6$. Every moving root has the form
+$c+\alpha z+\bar\alpha/z$, with $c\in\Q$ and $\alpha\ne0$.
+Two roots on opposite sides with the same $\alpha$ differ by a
+nonzero constant, since a common root function would give
+$\delta=0$. All other differences from a moving root have pole
+order one. Thus each moving root has exactly
+$h=n-6d>0$ opposite matches. This already forces both rows to move.
+Counting from each side shows that the nonzero leading coefficients
+coincide as sets, each with multiplicity exactly $h$ on each side.
+They form $g$ rotation orbits of size six. Both rows have $6gh$
+moving labels, hence both parameter degrees are $gh=k$.
+
+Choose representatives $\alpha_i$, put $A_i=\alpha_i^6$ and
+$u_i=\alpha_i\bar\alpha_i$. The $A_i$ are distinct and nonzero.
+Rotation preserves the lists of $h$ centers at each leading
+coefficient within an orbit. Write $D_{i,r}$ for the difference of
+their $r$th power sums on opposite sides, so $D_{i,0}=0$.
+Newton's identities give equality of the root power sums through
+degree $n-1$. For $p,r\ge1$ with $6p+r\le n-1$, compare the
+$z^{6p}$ coefficients in degree $6p+r$ and divide by six:
+\begin{equation}\label{eq:harmonic}
+ \sum_{i=1}^g A_i^p
+  \sum_{j=0}^{\lfloor r/2\rfloor}
+  \frac{(6p+r)!\, u_i^j D_{i,r-2j}}{(6p+j)!\,j!\,(r-2j)!}=0 .
+\end{equation}
+Indeed the positive and negative factors occur $6p+j$ and $j$
+times. The rotation phases cancel and the fixed roots contribute
+nothing.
+
+If $h\ge2$, then $6g+h\le6gh=6k\le n-1$. For $1\le r\le h$
+use $p=1,\ldots,g$ and induct on $r$. The lower moments vanish, so
+after division by $\binom{6p+r}r$ the equations are
+$\sum_i A_i^pD_{i,r}=0$. The determinant is $\prod_i A_i$ times
+the Vandermonde determinant. Thus $D_{i,r}=0$ throughout. Newton's
+identities determine each list of $h$ centers including multiplicity.
+The rows would share moving roots, a contradiction. Consequently
+$h=1$, and $6k<n=6d+1\le6k+1$ forces $d=k$, $g=k$ and exactly
+one fixed root on either side.
+
+For $k\ge2$ take $p=1,\ldots,k-1$ and $r=1,2$ in
+\eqref{eq:harmonic}. Write $c_i,c'_i$ for the two centers in orbit
+$i$. The vectors $(c_i-c'_i)_i$ and $(c_i^2-{c'_i}^2)_i$ lie
+in the same one-dimensional kernel, since every maximal minor of
+$(A_i^p)$ is nonzero. Every entry of the first vector is nonzero.
+Hence $c_i+c'_i=2b$ is constant. After translation by $b$, three
+rotations negate the nonconstant part, so the moving lists are
+opposites. The second moments now give equal squares of the two
+translated fixed roots. They cannot coincide, so they too are
+opposites. The common mean of the rows is therefore the constant
+$b\in\Q$, and odd degree gives the stated polynomial identity.
+\end{proof}
+
+The line theorem gives $n\le6$ for $k=1$, and
+Theorem~\ref{th:quadratic} below gives $n\le10$ for $k=2$.
+For $k=3$ the general bound is $19$, or $18$ without reflection.
+It gives no exclusion at $n=11$ for cubic paths and does not assert
+existence at the critical degree. The coefficient check in
+\texttt{harmonics.py} is a finite check of \eqref{eq:harmonic}.

@@ -1,0 +1,22 @@
+\subsection{An independent proof for two unmarked sextics}
+For $A=B$ the excess is six, impossible. For nonconstant, distinct directions, the contact restrictions leave $(r,k)=(2,4),(4,2)$. The index four cannot occur: genus one has only involutory inertia, and in genus zero the rotation subgroup then has order four; the equal orbit lengths of its generator would make four divide six. Constant directions were dealt with above. Suppose $r=2$. The inverse-coordinate bound gives $2h\ge5m/2$, so $h>2$. This excludes all genus-zero groups. In genus one the stabilizers $H_f,H_g$ of the two root coordinates, both of order $h$, contain negative-linear-part elements because their quotients are rational. Thus $h$ is even, and $6h=|G|\le32$ forces $h=4$, $|T|=12$. The two subgroups $K_i=H_i\cap T$ have order two; they are normal in $G$, and they are distinct by faithfulness of the joint splitting cover. Consequently $T\simeq\mathbb Z/2\mathbb Z\times\mathbb Z/6\mathbb Z$ and is killed by six.
+
+Write $H_i=\langle K_i,u\mapsto b_i-u\rangle$. The inertia at $q$ gives $2q=b$ for a negative-linear-part element with constant $b$. In particular $t_i=2q-b_i\in T$, even when $b_i$ itself does not belong to $T$. Write $Y(\mathbb C)=\mathbb C/\Lambda$ in one common invariant parameter $u$, and $\Lambda_i/\Lambda=K_i$. Each $X_i$, and hence $w_i=1/X_i$, is a linear fractional transformation of $\wp_{\Lambda_i}(u-b_i/2)$. Here $m=2$ and $w_f-w_g$ has order five at $q$, with both coordinates unramified. Their Schwarzians and the first derivatives of their Schwarzians at $q$ agree. The identity
+\[
+     \{\wp_{\Lambda_i}(u),u\}=-6\wp_{\Lambda_i}(2u)
+\]
+follows by comparing principal parts at half periods and the constant Laurent term at zero. It is unchanged by postcomposition of the left-hand coordinate by a homography. We obtain equal finite $\wp$-coordinates \emph{and} equal $\wp'$-coordinates at the images of $t_f,t_g$ on the two normalized quotients $Y/K_i$. These are points killed by six in matching invariant-differential coordinates.
+
+Simultaneously put the three rational two-torsion abscissas on $Y$ at $0,1,L$, where $L\in\mathbb Q\setminus\{0,1\}$. A common quadratic extension to scale both ordinates is harmless. Translation away from short Weierstrass coordinates shifts both quotient abscissas by the same constant. Set $s=1+L$ and $(e_i,a_i)=(0,L),(1,1-L)$ for the two kernels. The normalized maps $X=x+a_i/(x-e_i)$, $Y'=y(1-a_i/(x-e_i)^2)$ give, on direct substitution,
+\[
+   (Y')^2=F_i(X)=X^3-sX^2+(L-5a_i)X+(4s-7e_i)a_i.
+\]
+Equality of both coordinates rules out $L=1/2$ (the two constant terms differ), and forces
+\[
+     X=(8L^2-3L+3)/(5(2L-1)).
+\]
+There is a short exact certificate for the remaining torsion test. For a cubic $F=X^3+AX^2+BX+C$, either $F(X)=0$, or the double has abscissa $D=F'(X)^2/(4F(X))-A-2X$. For $[6]P=0$ and $F(X)\ne0$ the double is a flex, so $F'(D)^2-4F(D)(A+3D)=0$. Insert the displayed $X$ in both cubics; the greatest common divisor of the two primitive flex numerators is one after the indicated denominators are removed (the denominator-free independent computation already gives one). The common primitive numerator of $F_i(X)$ is, up to sign,
+\[
+ (L^2-6L+1)(L^2+4L-4)(64L^2-64L+9).
+\]
+Its factors have discriminants $32,32,1792$, none square. Thus $L$ cannot be rational. The symbolic division-polynomial check and independent integer-polynomial Euclidean/flex check are supplied as \texttt{six\_sharp\_q.py} and \texttt{audit\_six\_pure.py}. This excludes the last sextic configuration without assuming any classification of the marked cases.

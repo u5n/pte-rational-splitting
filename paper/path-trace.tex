@@ -1,0 +1,189 @@
+\subsection{Inertia two and the two inverse branches}
+Suppose $m\le2$. The bound with $m$ in place of the maximum inertia
+order is valid since the argument counts only places over infinity.
+Thus $n=11$ or $12$, $m=2$, $d=2$, and both parameter degrees equal two.
+The target differential $\theta$ has a simple pole at infinity unless
+the covering differential has a double pole above it. In that event
+the cover is rational and there are just the two conjugate poles over
+infinity, so the argument of \eqref{eq:rotbudget} with $m=2$ rules it out.
+
+For each moving irreducible factor let $k_i$ be its parameter degree.
+The correspondence inequality gives $2R_i\ge(n-8)k_i$, with
+$R_i\le2k_i$. Therefore each factor has $k_i$ different places over
+$x=\infty$, and $x$ is unramified there. Indeed a single place for
+$k_i=2$ would give $R_i\le2$. We allow either genus for the intermediate curves. In particular
+a quotient by translations of an elliptic curve can still ramify over
+the parameter line.
+
+Write $u_1,u_2$ and $v_1,v_2$ for the two branches of $1/t$ over
+$x=\infty$ for the respective rows, counting multiplicity.
+Set $e_{ij}=\ord_{x=\infty}(u_i-v_j)$. At each $u_i$ the product of
+its two differences is $-u_i^2\delta(1/u_i)/Q(x,0)$, so
+$\sum_j e_{ij}=n$. The column sums are also $n$.
+All four branches have order two. Otherwise a branch of order one
+must occur in a single quadratic factor with orders $1,2$.
+The other row must also contain a branch of order one, since otherwise
+the row sum at that branch is two. For the first row, the positive
+excesses $\max(0,e_{ij}-\ord u_i)$ now sum to at least
+$2n-6+1>16$, the extra unit coming from the pair of unequal orders
+with $\ord u_i=2$. This violates the correspondence bound $4\cdot2\cdot2$.
+
+\subsection{Squared velocities on the root line}
+On each moving curve define the meromorphic function
+\[
+                  W=(dx)^2/t^*\theta .
+\]
+The denominator has no zeros. Thus $W$ is regular away from the poles
+of $x$, and at each such simple pole it has pole order exactly four,
+since $t$ has index two and $\theta$ a simple pole there.
+For a linear factor in $t$ this gives a polynomial of degree four in
+$x$. For a quadratic factor the map to the $x$-line has degree two.
+It has a model $y^2=D(x)$ with $D$ squarefree of degree $2$ or $4$,
+according as its genus is zero or one, since infinity is unbranched.
+In particular in the expression $W=A(x)+B(x)y$ the two coefficients
+are polynomials, with $\deg A\le4,\ \deg B\le4-\deg(D)/2$.
+At each branch point of $x$, $dx$ has a simple zero. The differential
+$t^*\theta$ has no zero there, so $W$ vanishes to order at least two.
+Its odd part vanishes to order at least three. Thus $D\mid B$.
+In genus one this forces $B=0$. In genus zero the square of the branch
+difference of $W$ has form $D^3 L^2$, $\deg L\le1$, absorbing constants.
+
+To see that $B=0$ cannot occur on an irreducible quadratic factor,
+put $z=1/x$ and write $\theta=\rho(u)\,du^2/u$ with $\rho(0)\ne0$.
+For $u=z^2 h(z)$, we have
+\[
+ W=z^{-4}\,\frac{h}{\rho(z^2 h)(2h+zh')^2}.
+\]
+If two distinct branches $u,v$ have difference of order $e\ge2$,
+their corresponding $W$'s differ to order exactly $e-6$.
+For $e=2$ compare the leading reciprocals of $h(0)$.
+For $e>2$ the relative leading change in the displayed fraction
+is $-(e-1)$ times the relative leading change in $h$.
+Thus distinct branches give distinct $W$'s. Consequently a quadratic factor has genus-zero normalization. Write $W_i,Z_j$ for the two
+lists of values on the inverse branches. Each list has polynomial
+elementary symmetric functions by integrality over the affine line.
+
+\begin{lemma}\label{lem:trace}
+The two traces $W_1+W_2$ and $Z_1+Z_2$ coincide. The polynomials
+$U=(W_1-W_2)^2$ and $V=(Z_1-Z_2)^2$ satisfy
+$\deg(U-V)=12-n$.
+\end{lemma}
+\begin{proof}
+The sums of the $u$- and $v$-pairs differ by $O(z^n)$, by comparing
+the coefficients of $t$ divided by the intercepts in the two rows.
+Their products likewise differ by $O(z^n)$. Thus for
+$h_i=u_i/z^2$ and $l_j=v_j/z^2$ the means differ by $O(z^{n-2})$
+and the squares of the half-differences by $O(z^{n-4})$.
+If the two leading $h$-values are distinct, match the roots of these
+quadratics to order at least $n-4$. The operator $z\,d/dz$ preserves
+these estimates, so the traces differ by $O(z^{n-8})$.
+
+If the leading values coincide, write $h_i=h_0\pm b$ and
+$l_i=l_0\pm c$. Put $D_0=z\,d/dz$.
+The sum of the two displayed fractions for $h_0\pm b$ is a formal
+series in the mean and its derivative near their constant terms
+and in $b^2,bD_0 b,(D_0 b)^2$, by simultaneous sign invariance.
+The latter three expressions differ from their $c$ counterparts by
+$O(z^{n-4})$. Indeed the first difference is $(b-c)(b+c)$,
+the second follows by differentiating it, and the third is
+$D_0(b-c)D_0(b+c)$. This proves the same trace estimate.
+A polynomial vanishing at infinity is zero.
+With equal traces,
+\[
+                  \prod_{i,j}(W_i-Z_j)=(U-V)^2/16 .
+\]
+The order of the product is $\sum_{i,j}(e_{ij}-6)=2n-24$,
+giving the asserted exact degree.
+\end{proof}
+
+\paragraph{Excluding all irreducible quadratic factors.}
+Each of $U,V$ is either a polynomial square (possibly zero) from two
+linear factors, or $D^3 L^2$ with $D$ squarefree quadratic and
+$0\ne L$ of degree at most one. In the latter case its degree is six
+or eight. If either has this form the other must have the same degree.
+They are coprime since a shared zero would give a double zero of
+their nonzero difference of degree at most one. For a coprime pair
+of equal degree $a$ with difference of degree $b<a$, the number of
+distinct zeros of their product is at least $a+1-b$. Indeed
+$U'V-UV'$ is nonzero of degree at most $a+b-1$, and each root of
+multiplicity $l$ contributes at least $l-1$.
+At degree six a nonsquare has at most two distinct zeros and the other
+polynomial at most three. At degree eight the corresponding bounds are
+three and four. Both contradict the inequality. Thus each row has
+two parameter-linear factors. The difference of the two squares of
+polynomials has degree at most one, so each square root has degree
+at most one by factoring the difference. At $n=11$ both square roots
+are linear with nonzero leading term, at $n=12$ both are constant.
+
+\subsection{Returning to small rational maps}
+We now have four rational root maps $f$ of pole order two at infinity,
+with the sum of their degrees on each row at most $n$. Their inverse
+branches $u=1/f$ have pairwise contact at least five by
+Lemma~\ref{lem:trace} and the order comparison. At $n=11$ there is a
+matching of the two rows with contact six for the matched pairs and
+five otherwise. Indeed the two linear square roots agree up to sign
+in the linear coefficient, and no cross difference vanishes identically.
+At $n=12$ every cross contact has order six.
+
+We recall precisely what is needed from the sextic comparison.
+For two distinct such maps of degrees at most six with contact six
+and common splitting cover, the pole divisors of the pulled-back
+differentials are disjoint. The genus-zero argument of
+Section~\ref{sec:b6-rational-classification} excludes this case.
+In genus one the normalized isogeny comparison of
+Appendix~\ref{app:b6-small-kernels} forces degrees two and four with
+an even pair. Those steps used only this contact, the degree bounds
+and simultaneous splitting, with no restriction on the original
+fixed factors. Normalize the common polynomial part of all four
+maps to $x^2$ by rational affine changes. The same two-map calculation
+including its rank-zero exception now gives $x^2,x^2+K/x^2$ with
+$K\ne0$. The common branch set is
+$\{\infty,0,2\sqrt K,-2\sqrt K\}$. With $\eta(t)=4t(t^2-4K)$,
+all four polynomials $\eta(f)/(f')^2$ have the form
+$x^4+q_f x+r_f$ since they differ by terms of degree at most one.
+The corresponding marked curves and common target have equations
+\[
+ v^2=u^3+\beta_f u+q_f^2,\quad \beta_f=-4r_f,\qquad
+ V^2=U^3+H U,\quad H=-64K\ne0 .
+\]
+Here $U=4t$, and these are the same differential normalizations as
+in the sextic calculation.
+
+At $n=11$ some matched pair has both degrees at most six. Otherwise
+each row has a degree exceeding six. In genus zero a degree between
+seven and nine can divide an allowed group order only at eight,
+forcing group order eight and the smaller degree two.
+In genus one each degree divides the rational translation subgroup
+order, as the stabilizer giving a rational quotient contains a reflection.
+Mazur's list allows order $1,\ldots,10,12$ or $16$.
+A degree seven or nine cannot occur with a second degree at least two
+and sum at most eleven dividing the same order. A degree eight forces
+the second degree two. Thus in either genus both rows would contain
+the same quadratic polynomial, their common polynomial part, impossible.
+
+Apply the preceding small-pair result to this match.
+The two remaining maps have $q_f\ne0$ by the contacts of order five
+with the first pair. At least one has degree at most six, since
+otherwise the same large-degree argument forces degree two in both
+rows. For this small map the non-2-torsion comparison in the
+$\alpha=0$ chart of Appendix~\ref{app:b6-small-kernels} gives a
+nonzero constant coefficient on the normalized target: it is
+$-27,-34$ or $-594$ times $q_f^2$. This contradicts the target above.
+
+At $n=12$ choose a smallest degree on each side. Both are at most six,
+giving the same normalized pair. Now all $q_f=0$. For a map of degree
+$a$, the normalized isogeny between these two smooth cubics implies
+\[
+                         |\beta_f|=|H|/a^2 .
+\]
+Indeed the area of the period lattice for $du/(2v)$ on
+$v^2=u^3+\beta u$ is proportional to $|\beta|^{-1/2}$ by scaling.
+The source lattice has index $a$ in the target lattice by preservation
+of the differential. The small pair gives $\beta_2=-H/4$ and
+$\beta_4=H/16$ by direct substitution. The two sums of the $\beta$'s
+on opposite rows agree by the trace lemma. If the remaining degrees
+are both at least three, their difference in coefficients has modulus
+at most $2|H|/9<5|H|/16$. A further degree two must be on the side
+already containing the unique quadratic polynomial and has the same
+coefficient. The opposite side, with both degrees at least three,
+cannot equal this sum either. The finite calculations for both inertia cases are recorded in \texttt{path\_trace.py}. This completes Theorem~\ref{th:quadratic}.

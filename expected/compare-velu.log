@@ -1,0 +1,35 @@
+V 3T3 [1, u, 2*u, -18*u, -u*(27*u + 16), -u**3*(27*u - 4)]
+V 4T4 [u + 1, u, 2*u, -u*(5*u + 18), u*(u - 16)*(3*u + 1), -u**4*(4*u - 1)]
+V 5T5 [u**2 + 2*u - 1, (2*u - 1)/2, u*(2*u - 1), (2*u - 1)*(20*u**2 - 39*u + 10), (2*u - 1)*(64*u**4 - 448*u**3 + 496*u**2 - 310*u + 79)/4, -(2*u - 1)**5*(4*u**2 + 18*u - 11)/16]
+V 6T3 [u**2, u - 1, 2*u*(u - 1), 40*u**3 - 198*u**2 + 288*u - 135, (u**2 - 8*u + 6)*(32*u**3 - 128*u**2 + 192*u - 99), (u - 1)**3*(u + 3)*(2*u - 3)**2]
+V 6T6 [u**2 + 2*u - 2, (u - 1)*(u + 1), 2*u*(u - 1)*(u + 1), -(u - 1)*(5*u**3 - 7*u**2 + 73*u - 35), (u - 1)*(u**2 - 10*u + 8)*(3*u**3 + 19*u**2 - 3*u + 13), -(u - 1)**6*(u + 1)**2*(4*u - 5)]
+PAIR 3T3 3T3 res 1
+ NONSINGULAR DISTINCT RATIONAL PAIR []
+PAIR 3T3 4T4 res u**2
+ NONSINGULAR DISTINCT RATIONAL PAIR []
+PAIR 3T3 5T5 res u**3
+ NONSINGULAR DISTINCT RATIONAL PAIR []
+PAIR 3T3 6T3 res u*(27*u - 4)**3/19683
+ NONSINGULAR DISTINCT RATIONAL PAIR []
+PAIR 3T3 6T6 res u**2
+ NONSINGULAR DISTINCT RATIONAL PAIR []
+PAIR 4T4 4T4 res (u + 1)**2
+ NONSINGULAR DISTINCT RATIONAL PAIR []
+PAIR 4T4 5T5 res u**4*(u + 1)**12
+ NONSINGULAR DISTINCT RATIONAL PAIR []
+PAIR 4T4 6T3 res u*(u + 1)**12
+ NONSINGULAR DISTINCT RATIONAL PAIR []
+PAIR 4T4 6T6 res u**3*(u + 1)**12
+ NONSINGULAR DISTINCT RATIONAL PAIR []
+PAIR 5T5 5T5 res (2*u - 1)*(u**2 + 2*u - 1)**8/2
+ NONSINGULAR DISTINCT RATIONAL PAIR []
+PAIR 5T5 6T3 res (2*u - 1)*(u**2 + 2*u - 1)**12/2
+ NONSINGULAR DISTINCT RATIONAL PAIR []
+PAIR 5T5 6T6 res (2*u - 1)**4*(u**2 + 2*u - 1)**12/16
+ NONSINGULAR DISTINCT RATIONAL PAIR []
+PAIR 6T3 6T3 res u**16*(2*u - 3)**2/4
+ NONSINGULAR DISTINCT RATIONAL PAIR []
+PAIR 6T3 6T6 res u**24*(u - 1)**3
+ NONSINGULAR DISTINCT RATIONAL PAIR []
+PAIR 6T6 6T6 res (u**2 + 2*u - 2)**8
+ NONSINGULAR DISTINCT RATIONAL PAIR []

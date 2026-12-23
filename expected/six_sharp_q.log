@@ -1,0 +1,5 @@
+common X (8*L**2 - 3*L + 3)/(10*L - 5) degree-2-specialization difference 7/2
+common candidate 2*(L**2 - 6*L + 1)*(L**2 + 4*L - 4)*(64*L**2 - 64*L + 9)
+quadratic discriminant 32
+quadratic discriminant 32
+quadratic discriminant 1792

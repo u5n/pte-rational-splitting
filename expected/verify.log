@@ -1,0 +1,5 @@
+two maps x^2+144/x^2, x^2, tending to a common pole of index 2, have reciprocal difference -144/(x^2(x^4+144)), order 6. Simultaneous split t: 11 distinct of first 12 multiples; 2R (Fraction(25, 4), Fraction(-35, 8))
+n=7,8 only (k,r)=(1,6),(2,6); n>=9 none (checked to25, general proof in text)
+six-term AP vs Chebyshev-six normalized coefficient ratios: 37/175 1/4
+elementary integral test terminal-degree alternative checked at n5..20
+lower integer threshold: 100 distinct full proper n=3 samples on the same line; identity in m proves infinitely many

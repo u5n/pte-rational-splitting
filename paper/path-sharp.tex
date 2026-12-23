@@ -1,0 +1,105 @@
+\section{Quadratic paths with arbitrary fixed factors}\label{sec:paths}
+\begin{theorem}\label{th:quadratic}
+Let $P,Q\in\Q[t,x]$ be monic in $x$ of the same degree $n\ge11$.
+Suppose they have parameter degrees at most two, at least one is moving,
+and $P-Q=\delta(t)\ne0$. Only finitely many rational parameters split
+both rows over $\Q$. Fixed factors and multiplicities are allowed on
+both sides.
+\end{theorem}
+We use the degree inequality of the previous section and the small
+quotient comparison in Section~\ref{sec:b6-rational-classification}.
+All finiteness statements concern one specified path.
+
+Suppose to the contrary that there are infinitely many such parameters.
+Use the joint cover $Y$, the invariant quadratic differential and
+the notation $m,d,k$ of Theorem~\ref{th:rotation}.
+
+\subsection{A conjugate pair above infinity}
+Suppose $m>2$. By \eqref{eq:rotbudget}, $k\le2$ and $n\ge11$
+force $S=1$, $m=6$ and $d=k=2$. A row of parameter degree two
+has twelve moving labels. Thus $12\le n\le13$ by
+Theorem~\ref{th:rotation}. Its two moving orbits, counted with
+multiplicity, have the form
+\[
+ c+a\zeta^jz+\bar a\zeta^{-j}z^{-1},\qquad 0\le j<6 .
+\]
+Write $u=a\bar a>0$, $A=a^6$ for the first orbit and $v,B$ for
+the corresponding quantities of the second. In particular $u,v$
+are rational. The quadratic field contains $\zeta$, hence is
+$\Q(\sqrt{-3})$. Its roots of unity have order dividing six. Thus
+$A+B\ne0$, as the quotient of two leading coefficients cannot have
+sixth power $-1$.
+
+For $n=13$ the proof of Theorem~\ref{th:rotation} gives distinct
+$A,B$, matching opposite orbits and a common reflection center.
+Translate that center to zero and write the centers as $s,t_0$
+and $-s,-t_0$, respectively. Both are nonzero, and power seven
+gives $As+Bt_0=0$. In powers nine and eleven the $z^6$
+coefficients, divided by the respective nonzero weights from power
+seven and common numerical factors, give
+\[
+ s^2+\tfrac67u=t_0^2+\tfrac67v,\qquad
+ s^4+\tfrac{20}7s^2u+\tfrac{15}{14}u^2
+ =t_0^4+\tfrac{20}7t_0^2v+\tfrac{15}{14}v^2 .
+\]
+If $u=v$, the centers agree up to sign, so $A=\pm B$. Opposite
+sixth powers have already been excluded.
+Otherwise elimination gives
+$112s^2=63v-33u,\ 112t_0^2=63u-33v$.
+Taking absolute squares in $As+Bt_0=0$ now forces $x=u/v$ to satisfy
+\[
+      (x-1)(11x^6-10x^5-10x^4-10x^3-10x^2-10x+11)=0 .
+\]
+The only positive rational root is $1$ by the rational root test.
+
+At $n=12$ compare first with a row of smaller parameter degree.
+Power six has nonzero $z^6$ coefficient $6(A+B)$, ruling out a stationary
+row. With just one moving orbit opposite, translate its center to zero
+and write $C,w$ for its sixth power and squared radius. Then $A+B=C$.
+The two centers $s,t_0$ on the first row satisfy $As+Bt_0=0$ by power
+seven. If either is nonzero, both are nonzero. Powers nine and eleven
+give exactly the two equations of the preceding case, as the opposite
+center is zero and each of these coefficients is odd in the center.
+Hence $u=v$ and $A=\pm B$. The only remaining choice $A=B$ would
+give $w^3=2u^3$, impossible over $\Q$. If both centers vanish, powers
+eight and ten give $Au+Bv=Cw$ and $Au^2+Bv^2=Cw^2$. Thus
+$AB(u-v)^2=0$, giving $u=v=w$. Now $A/B$ is a primitive cube root of
+unity by equal moduli. The quotient of the leading coefficients would
+be a root of unity in $\Q(\sqrt{-3})$ with nontrivial sixth power.
+
+Thus for $n=12$ both rows have two moving orbits. Center them by
+their common mean. Write $c,-c$ for the
+two centers of one row, and use primes for the other. There must be no
+matching leading coefficient. Set $q=c^2+u+v$. The constant Laurent
+coefficients of powers two, three and five, divided by twelve, are
+\[
+      q,\quad 3c(u-v),\quad 5c(u-v)(2c^2+3(u+v)).
+\]
+If the third moment is nonzero these determine $c,u,v$ up to orbit
+exchange. The coefficients of $z^6$ in powers six and seven then
+determine $A+B$ and $c(A-B)$, a contradiction.
+If $c=c'=0$, the second and fourth constant coefficients determine
+the unordered pair $u,v$ since the fourth is $3(u^2+v^2)$. For unequal
+radii the sixth and eighth powers give $A+B$ and $Au+Bv$.
+For equal radii a pair of complex numbers of the same prescribed
+modulus with prescribed nonzero sum is unique up to exchange.
+Again $A+B$ cannot vanish by the roots-of-unity argument.
+If $c,c'\ne0$ but the third moment vanishes then $u=v$ and $u'=v'$.
+The ratio of the $z^6$ coefficients in powers eight and six is
+$28c^2+8u$, so $q$ determines $c^2$ together with this ratio. Power
+seven finishes as before.
+
+It remains to compare $c\ne0,\ u=v$ with $c'=0$. Divide the parameters
+of squared size by $u$ and put $z_0=c^2/u>0$, $p=u'v'/u^2$.
+The normalized second and fourth constant coefficients give
+$q/u=z_0+2$ and $3((z_0+2)^2-2p)=z_0^2+12z_0+6$.
+After this substitution, constant coefficients of powers six and eight
+give respectively
+\[
+   z_0^2(z_0-10)=0,\qquad
+   4z_0^2(11z_0^2-84z_0-315)/9=0,
+\]
+which have no common positive root. These formulas follow by expanding
+one orbit, whose constant moment of order $j$ is
+$\sum_{l\le j/2}\binom j{2l}\binom{2l}l c^{j-2l}u^l$.
+This finishes the case $m>2$.

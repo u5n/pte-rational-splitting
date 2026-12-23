@@ -1,0 +1,23 @@
+\section{Contact bounds for polynomial parameter paths}
+We first bound the degree for arbitrary polynomial families and then treat all quadratic paths at size eleven and above. Both rows may have fixed factors.
+\begin{proposition}[A contact budget against an arbitrary second row]\label{pr:curvebudget}
+Let $P,Q\in\Q[t,x]$ be monic of the same $x$-degree $n$, with nonzero $\delta(t)=P-Q\in\Q[t]$. Suppose a moving factor of $P$ is $p(x)+ta(x)$, where $p,a$ are coprime, and the root map $f=-p/a$ has a pole of order $r$ at $x=\infty$. If infinitely many rational parameters split both rows, then
+\[
+                          n\le r\deg\delta+4\deg_t Q .
+\]
+There is no irreducibility or base-point-freeness hypothesis on $Q$.
+\end{proposition}
+\begin{proof}
+Use the common normal cover and target quadratic differential $\theta$ as in Proposition~\ref{pr:contact}. The differential $f^*\theta$ on the rational root coordinate has no zero and at most four poles counted with multiplicity. For each nonstationary irreducible factor of $Q$ let $C$ be its normalized smooth projective root curve, with root-coordinate map $x_C$ and parameter map $t_C$. Count factors with their multiplicities. The curve $C$ is intermediate in the normal splitting cover, so $t_C^*\theta$ has no zeros and polar degree $4-4g(C)$. Put $k_C=\deg x_C$, the degree in $t$ of this factor. The pullback $x_C^*(f^*\theta)$ has polar degree at most $4k_C$, hence zero degree at most $4k_C+4g(C)-4$. Consequently the ratio $t_C^*\theta/(f\circ x_C)^*\theta$ has degree at most $4k_C$. This uses only the single joint low-genus cover for the original rows, not an assertion about complete splitting after composing with $x_C$.
+
+At each point $v$ of $C$ over $x=\infty$ the parameter $t_C$ also has a pole, by integrality of the monic root over $\Q[t]$. Write $w=1/f$, $v_C=1/t_C$, and put $e_v=\ord_v(w\circ x_C-v_C)$ and $r_v=\ord_v(w\circ x_C)$. The functions cannot agree identically, since $\delta\ne0$. If $e_v>r_v$ the local expansion used in Proposition~\ref{pr:contact}, in the local parameter on $C$, gives a zero of order $e_v-r_v$ of the differential ratio minus one. Its nonzero leading coefficient also excludes a constant ratio in this case. Therefore
+\[
+                    \sum_{v\mid\infty} e_v\le rk_C+4k_C.
+\]
+Set $k=\deg_t Q=\sum_C k_C$ (stationary factors have $t$-degree zero). Over the algebraic closure of $\Q(x)$ write $Q(x,t)/Q(x,0)=\prod(1-t v_C)$, taking all $t$-branches with multiplicity. Substitution of $t=f(x)$ and multiplication by $w(x)^k$ show that the order at $x=\infty$ of $\prod(w-v_C)$ equals $rk+n-r\deg\delta$, because $Q(x,f(x))=-\delta(f(x))$ and the monic $Q(x,0)$ has pole order $n$. The valuation of the norm is the sum of the local orders $e_v$ over all geometric branches. Summing the preceding bounds gives $rk+n-r\deg\delta\le rk+4k$ as required.
+\end{proof}
+
+\input{general-correspondence-lemma}
+\input{harmonics}
+\input{path-sharp}
+\input{path-trace}

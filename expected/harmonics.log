@@ -1,0 +1,4 @@
+Formal positive harmonics verified through degree 60: 280
+Center multisets with repetition checked: 1715
+General and non-reflected ceilings at k = 1,2,3 before line/quadratic improvements:
+[(1, 7, None), (2, 13, 12), (3, 19, 18)]

@@ -1,0 +1,5 @@
+paired chord quintic even coefficients: [b*(3*b + 1)/3, (27*b**2 - 9*b - 1)/(27*b)]
+quartic squarefree target discriminant root-sum difference: -(3*r**2 - 3*r + 1)/(16*r**2*(r - 1)**2)
+  squarefree target discriminant: (4*r*z - 4*z + 1)*(16*r**2*z + 3*r + 1)/(64*r**2*(r - 1))
+  squarefree target discriminant: (4*r*z + 1)*(16*r**2*z - 32*r*z + 3*r + 16*z - 4)/(64*r*(r - 1)**2)
+PASS: no rational or real nonsingular parameter.

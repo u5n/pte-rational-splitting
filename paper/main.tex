@@ -1,0 +1,127 @@
+\documentclass[11pt]{article}
+\usepackage{amsmath,amssymb,amsthm,geometry,hyperref}
+\hypersetup{hidelinks}
+\geometry{margin=1.05in}
+\setlength{\emergencystretch}{2em}
+\newcommand{\ord}{\operatorname{ord}}
+\newcommand{\RR}{\mathbf R}
+\newcommand{\Q}{\mathbf Q}
+\newcommand{\PP}{\mathbf P}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\title{Simultaneous rational splitting of equal-moment pairs on coefficient lines and polynomial paths}
+\author{}\date{Preprint, December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+Fix a line in the coefficient space of pairs of monic degree-$n$ polynomials that differ by a constant. The parameters at which both polynomials split over $\Q$ and are distinct are finite for $n\ge7$, and the threshold is sharp. For integral roots in a fixed lattice the parameters are effectively enumerable for $n\ge4$, again sharply. We distinguish an unrestricted line, where roots need not be prescribed but fixed factors are allowed, from a pencil whose own members have no common root. Under an individual coprimality hypothesis the elementary integral threshold drops to three. Our rational finiteness proof uses a contact bound for two maps with a joint low-genus Galois closure, followed by an arithmetic classification of the limiting sextic coverings. We classify all sextic lines with infinitely many proper split parameters. With both rows free of fixed roots the rational threshold falls to four. For nonstationary polynomial paths of maximum parameter degree $k$ with a nonzero gap polynomial we prove that infinitely many split fibres require $n\le6k+1$. At equality for $k\ge2$ the rows are reflections about a common rational center, each with exactly one fixed root. For $k=2$ we improve this to $n\le10$, allowing arbitrary fixed and repeated factors. The general bound uses Laurent coefficients on the joint splitting cover. The quadratic case also compares traces on inverse branches. The finiteness results give no uniform height bound and leave open the existence of isolated solutions.
+\end{abstract}
+
+\section{Definitions and the arithmetic distinctions}
+Let $P,Q\in\Q[x]$ be monic of degree $n$ and $A,B\in\Q[x]$ of degree less than $n$, not both zero. Assume $P-Q,A-B\in\Q$. For $t\in\Q$ let
+\[
+                    P_t=P+tA,\qquad Q_t=Q+tB .
+\]
+The constant difference need not be fixed as $t$ varies. A parameter is \emph{proper} if $P_t\ne Q_t$; their difference then precludes any common root. Repeated roots within a row are allowed. Root multiplicities count throughout. Newton's identities identify a proper fully split fibre with two distinct multisets of $n$ roots having equal power sums for degrees $1$ through $n-1$. There is no preliminary centering, rescaling, weighted projectivization, or quotient by affine equivalence.
+
+An \emph{unrestricted line} here means no fixed roots are specified or forbidden. It does not require $\gcd(P,A)=\gcd(Q,B)=1$. Say that a moving row is \emph{base-point-free in the affine root coordinate} when the gcd of its intercept and direction is $1$. Distinctness across rows is a different condition: at a proper fibre it is automatic. Integral roots mean roots in $\mathbf Z$ in these fixed coordinates; clearing denominators separately for every rational fibre defines a different question.
+
+\begin{theorem}\label{th:wide}
+For each unrestricted line, the set of proper parameters with both rows split over $\Q$ is finite if $n\ge7$. This need not hold for $n=6$. The set with both rows split over $\mathbf Z$ is finite and effectively enumerable if $n\ge4$; this need not hold for $n=3$. If at least one moving row is base-point-free in the affine root coordinate, the elementary integral conclusion already holds for $n\ge3$ and fails in general for $n=2$, even with both rows base-point-free.
+\end{theorem}
+
+These are per-line assertions, not global bounds across the union of all lines. Finiteness from Faltings is not an algorithm for the rational fibres. Standard elliptic-curve facts used below, including behavior of reduction and two-isogeny descent, may be found in \cite{Silverman}. General effective methods for complete specialization over the integers were available to Zannier \cite{Zannier}; we do not claim the general existence of an algorithm as new. Our integral proof gives an elementary procedure using only integer divisors, polynomial factorization, and a quadratic end case. For rational points Pakovich's studies of genus-zero and genus-one Galois closures and full splitting over a number field are close precedents \cite{Pak16,Pak24}. The base field matters: for the pair $x^n-t,x^n-2^nt$, the geometric joint splitting cover has genus zero and infinitely many split fibres exist over $\Q(\zeta_n)$, whereas there is no nonzero complete rational split fibre for $n\ge3$. This demonstrates why complex low genus does not imply the fixed-$\Q$ statement.
+
+\begin{center}
+\begin{tabular}{lcc}
+Hypotheses on the rows & Rational & Integral (effective)\\\hline
+Unrestricted & $n\ge7$ & $n\ge4$\\
+At least one moving row free; other may be stationary & $n\ge7$ & $n\ge3$\\
+Both moving; at least one free & $n\ge5$ & $n\ge3$\\
+Both moving and both free & $n\ge4$ & $n\ge3$
+\end{tabular}
+\end{center}
+Here \emph{free} means no fixed geometric root on that particular row. Each entry is a sharp universal cut-off for the stated per-line question, not a claim that every smaller degree on every line is infinite. The statements for higher-degree paths at the end of the paper have different hypotheses.
+
+\paragraph{Guide to the proofs.}
+Sections 2 and 3 give the joint contact estimate and the unrestricted
+threshold. Section~\ref{sec:b6-rational-classification} identifies the
+sextic exceptions. The two following sections deal with the other line
+conventions and the integral algorithm. For paths, the correspondence
+calculation needs no classification of the small maps. The last step
+in Section~\ref{sec:paths} uses the degree-two and degree-four
+conclusion of the sextic comparison. In particular, the dependency
+goes from the line calculation to the path theorem.
+\section{Contacts of simultaneously splitting maps}
+Let $f,g\in\Q(x)$ be distinct nonconstant maps with the \emph{same} source coordinate. A contact at a source point above a common target value has parameters $r,e$ if, for suitable local coordinates $z,w$ vanishing at the chosen points,
+\[
+ w(f)=a z^r+O(z^{r+1}),\qquad w(g)-w(f)=c z^e+O(z^{e+1}),\quad ac\ne0,\quad e>r .
+\]
+Both orders are invariant under common parameter changes.
+\begin{proposition}\label{pr:contact}
+If infinitely many rational target values split fully on both maps, then the sum of $e-r$ over all such distinct contacts is at most four. Every ramification index on either map belongs to $\{1,2,3,4,6\}$. If a contact has $r\ge3$ then $e-r\le2$ at that contact.
+\end{proposition}
+\begin{proof}
+Form the compositum of the Galois closures of $\Q(x)/\Q(f(x))$ and $\Q(x)/\Q(g(x))$ over their common target field $\Q(t)$. A nonbranch completely split rational value gives a rational point on its smooth projective model $Y$: at such a value all simple roots lift over $\Q[[t-t_0]]$, so the completion splits and has residue field $\Q$. In particular the constant field is $\Q$, and the arithmetic Galois group $G$ acts over $\Q$ as the geometric group. Removing the finitely many branch values, infinitely many target values still give infinitely many points of $Y(\Q)$. By Faltings \cite{Faltings}, $Y$ has genus zero or one.
+
+In either case there is a $G$-invariant complex quadratic differential $\omega$ with no zeros and poles of order at most two. In genus one choose a rational origin. Translations preserve regular differentials, and the linear parts of the finite group act on the real differential line by $\pm1$. Take the square of a nonzero regular differential. In genus zero $Y\simeq\PP^1_{\Q}$, so $G$ is a finite subgroup of $\mathrm{PGL}_2(\RR)$. Lifting matrices to absolute determinant one, including both signs, gives a finite linear group preserving a positive form by averaging. In coordinates placing its two conjugate isotropic lines at $0,\infty$, each map is $z\mapsto a z$ or $a/z$. The differential $(dz/z)^2$ works.
+
+Descend $\omega$ to the target as $\theta$. Indeed the coefficient multiplying $dt^2$ in the function field of $Y$ is $G$-invariant. The target and two intermediate source pullbacks have no zero and have pole order at most two, by the local pullback formula $s\mapsto j(s+2)-2$ at index $j$. The pole divisor of each source differential has degree four. The ratio $g^*\theta/f^*\theta$ on the common source thus has degree at most four. At a contact write $s=\ord_w\theta\ge-2$; a direct expansion gives
+\[
+ \frac{g^*\theta}{f^*\theta}
+     =1+(2e/r+s)(c/a)z^{e-r}+O(z^{e-r+1}).
+\]
+Since $e>r$, the displayed coefficient is nonzero. The zeros of the ratio minus one account for all contact excesses and prove the first assertion. With no contacts that bound is vacuous.
+
+A stabilizer on an elliptic $Y$ injects into the group of linear parts and has order at most two. In genus zero a point stabilizer is cyclic. The eigenvalue ratio of a finite-order matrix in $\mathrm{PGL}_2(\Q)$ is a primitive root of unity $\xi$ and its trace squared over its determinant is $2+\xi+\xi^{-1}\in\Q$; hence its order is $1,2,3,4$ or $6$. For $r\ge3$ the contributing inertia therefore fixes the isotropic pair individually, and the target quadratic differential has a double pole there. Both source pullbacks then have a double pole at the chosen contact, so the pole degree of their ratio is at most two, as claimed.
+\end{proof}
+
+\section{The rational threshold}
+If one row is constant in $t$, the other moves by an additive constant: its polynomial map to the parameter line has index $n$ at infinity. Thus there cannot be infinitely many complete splits for $n>6$ by the single-map inertia argument. Assume both rows move. Fixed polynomial factors may be divided out, provided their roots are rational; otherwise there are no complete rational splits. The remaining maps are $f=-P/A$, $g=-Q/B$ with the original coordinate $x$.
+
+If $A=B$ and $P=Q$ there are no proper fibres. In the case $A=B\ne0$, $P-Q\ne0$, let $k=\deg A$ and $r=n-k$. At infinity $1/f,1/g$ vanish to order $r$, and their difference is proportional to $A/(PQ)$, of order $2n-k$. Hence $e-r=n$ and Proposition~\ref{pr:contact} excludes infinitely many parameters for $n\ge5$. If $A-B\ne0$ is constant and $A,B$ are constant, use the index $n$ of either polynomial map at infinity. In the remaining case $k=\deg A=\deg B\ge1$; the leading coefficients of $A,B$ agree. The numerator of $1/f-1/g$ has degree $n$, since $(A-B)P$ has degree $n$ but $(P-Q)A$ does not. Thus $r=n-k$ and $e=n$. It follows that $k\le4$, or even $k\le2$ if $r\ge3$, and $r\in\{1,2,3,4,6\}$. The only cases with $n\ge7$ are $(n,k,r)=(7,1,6),(8,2,6)$.
+
+In these two cases the genus is zero. The rotation subgroup of $G$ has order six: it contains an inertia rotation of order divisible by six and cannot have larger order by the rational trace restriction. Every orbit of that cyclic normal subgroup on a transitive intermediate fibre has equal size. The rotation has one six-cycle there, so the degree of each reduced map is a multiple of six. It is at most eight, hence is exactly six. As the index at infinity is six, both maps are polynomials. A cyclic total group of order six is impossible: the intermediate curve would then be $Y$, but its real infinity cannot be one of the two nonreal rotation-fixed points. Thus $G$ is dihedral of order twelve, and the intermediate stabilizers are reflections, not the central order-two rotation.
+
+Conjugate the rotation and a reflection to $z\mapsto\zeta_6 z$ and $z\mapsto1/z$. A reflection $z\mapsto b/z$ has $b^6=1$ and quotient coordinate $z+b/z$; the common target coordinate $z^6+z^{-6}$ is a Chebyshev polynomial up to affine change of the source and sign. Pole uniqueness makes these changes affine in the original coordinates as well, with the same target change for the two maps. A real simple fully split fibre gives five real and distinct critical points of each degree-six polynomial by Rolle. Thus its two finite branch values are real, and normalizing those to $\pm1$ produces maps $\pm T_6(a x+b)$ with $a,b$ real: two distinct real critical points and real roots of $T_6'$ force this. Equal leading coefficients give the same sign and $|a|$ for the two maps. Since $T_6$ is even, they differ by translation of $x$. At $n=8$ their degree-five coefficients also agree (the contact has excess $k=2$), making the translation zero, a contradiction.
+
+At $n=7$ shift $t$ to the unique improper value so both intercepts become the same monic $Z$ of degree seven. Since $f=-Z/A$ and $g=-Z/B$ are polynomials, the two coprime linear directions divide $Z$. The two sextics share five roots counted with multiplicities and differ by a nonzero translation. A multiset of size six overlapping a nonzero translate in size five is one simple six-term arithmetic progression: along each translation orbit the upward jumps of its finite occupancy function have total one over all orbits. But the level of a Chebyshev sextic cannot be an affine progression. The centered monic polynomial of $\{-5,-3,-1,1,3,5\}$ has coefficient ratio $e_4/e_2^2=259/1225$; a centered Chebyshev sextic level has $e_4/e_2^2=1/4$. This proves the rational finiteness statement.
+
+\input{sextic-classification}
+\paragraph{Classical examples and sharpness of the contact bound.}
+The fixed-row sextic $x^2(x^2-M)^2$ arose earlier in formulas for multiple equal-moment rows \cite{Brady10,HT}; we use it as an example, not as a new construction. In the two-moving-row classification the triangle $(3,4,5)$ gives the root maps $x^2+144/x^2,x^2$. Their contact at infinity has excess exactly four, so Proposition~\ref{pr:contact} is sharp. An infinite set of the proper examples survives passage to common affine equivalence: each row has at least two distinct fixed rational roots and the rows are centered, so any affine map from a given pair has translation zero when compared with another and its scaling has only finitely many choices as it must hit a prescribed nonzero fixed coordinate.
+\paragraph{The affine-equivalence qualification.}
+For $n\ge3$ an infinite set of proper real split parameters on a nonconstant coefficient line cannot merely be one affine shape. Its common variance multiplied by $n$ (equivalently, the sum of squared deviations) is $V=(1-1/n)e_1^2-2e_2$, a polynomial of degree at most two, strictly positive at proper real fibres. Write $\delta(t)=P_t-Q_t$, of degree at most one. The ratio $V^n/\delta^2$ is invariant under common affine changes and row swap. If nonconstant, each value occurs for at most $2n$ parameters. If constant, comparison of degrees gives $V,\delta$ constant; the quadratic coefficient of $V$ then forces the affine $e_1$ constant too. With mean and variance fixed there are only the two affine choices of sign, and possibly a row exchange. Since a nonconstant affine line is injectively parametrized, each affine shape occurs only finitely often. This includes lines where one row is stationary.
+\section{Rational splitting when both rows have no fixed root}
+\input{B-strict-common}
+\input{B-strict-five}
+\input{B-strict-four}
+\input{B-one-free-five}
+The separate degree-six argument with inverse coordinates and small torsion is recorded in Appendix~\ref{app:strictsix}; alternatively the sextic classification above implies finiteness at once as both families have fixed roots.
+
+\section{Effective enumeration on a fixed integral lattice}
+Given a moving row, clear denominators of its intercept and direction by the same positive integer and divide off the polynomial gcd. Reject nonintegral roots of any fixed factor. One nonzero direction coefficient ensures that $Lt\in\mathbf Z$ for a computable, fixed positive integer $L$ whenever all original roots are integers, because all coefficients of the monic specialized polynomial are then integers. In reduced form the row is $p+t a=0$ with $p,a\in\mathbf Z[x]$ coprime over $\Q$. Let $R\ne0$ be an integer in $(p,a)$, computable by the Euclidean algorithm with denominators cleared. If $m$ is an integral root, then $a(m)\ne0$, $a(m)\mid Lp(m)$ and consequently $a(m)\mid LR$. For nonconstant $a$, factoring $a(x)-d$ for signed divisors $d$ of $LR$ finds every candidate $m$ and hence every $t=-p(m)/a(m)$. Factor both original rows to test the candidates. No bound on the other row was assumed.
+
+It remains to treat moving rows for which the reduced direction is constant. Their root maps are polynomials. A polynomial of degree at least three cannot have three real roots counted with multiplicity at a level outside the range of its real critical values. For example a Cauchy bound for the zeros of the derivative and an absolute-coefficient bound on this interval give a rational bound $R'$ above all absolute critical values (use any positive value if the derivative has no real root). Enumerate the finitely many $t$ with $Lt\in\mathbf Z$, $|t|\le R'$. This proves the claim for $n\ge3$ if a moving row is base-point-free, since its polynomial reduced case has degree $n$; it also treats the unrestricted case when one row is stationary.
+
+When both reduced directions are constant, each original direction divides its intercept up to constant factors. Equal directions would divide the nonzero constant difference of the intercepts and thus both be constant. For unequal directions of degree $k>0$ shift the parameter to the common intercept $Z$. Its coprime directions $A,B$ then both divide $Z$, so $2k\le n$. Each reduced degree $n-k$ is at least three for $n\ge5$. For $n=4$, only $k=2$ remains; then $Z$ is a nonzero constant times $AB$. Thus the two quadratic root maps differ by a nonzero constant $h$ and have equal quadratic and linear coefficients. Write one $F(x)=a x^2+b x+c$. A pair of integral roots $x,y$ at a common level yields
+\[
+                    (2ax+b)^2-(2ay+b)^2=\pm4ah.
+\]
+After clearing constant denominators the right side is a fixed nonzero integer. Factor it into ordered pairs of signed divisors to find every possible $x,y$ and test as before. This completes the algorithm.
+
+For unrestricted cubics, $(x-1)(x^2+x+t)$ and $(x+1)(x^2-x+t)$ have infinitely many integral split proper fibres $t=-j(j+1)$, $j\ge2$. For two base-point-free quadratics $x^2-t$, $x^2-2t-1$, take $t=u^2$ where $v^2-2u^2=1$; the positive powers of $3+2\sqrt2$ give infinitely many distinct parameters. The ratio $v^2/u^2=2+1/u^2$ distinguishes infinitely many pairs even up to affine equivalence and row swap. These examples distinguish fixed-lattice effective enumeration from rational per-fibre denominator clearing.
+
+\input{quadratic-eleven}
+\section{Scope}
+The argument for paths uses one parameter and fixed affine root coordinates. AI assistance was used for checking, proof development and exposition.
+
+Neither the finitely many rational parameters asserted in Theorem~\ref{th:wide} nor their heights are made effective by the genus argument. No uniform bound across all lines is asserted. In particular, applying the line theorem for size eleven is not an algorithm deciding the unrestricted size-eleven problem: every solution lies on many lines, and an infinite union of finite sets need not be finite.
+\appendix
+\input{sextic-kernel-appendix}
+\section{An independent check at six under rowwise coprimality}\label{app:strictsix}
+\input{B-strict-six}
+\bibliographystyle{plain}\bibliography{references}
+\end{document}

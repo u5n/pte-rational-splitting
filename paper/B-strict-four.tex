@@ -1,0 +1,60 @@
+\subsection{Two unmarked quartics}
+We continue to assume infinitely many completely rational split fibers of a proper strictly unmarked line, and derive a contradiction.
+
+\paragraph{Deck and branching reductions.}
+Each individual degree-four map has a deck involution defined over $\mathbb Q$. Indeed, on a rational common cover, $G$ is cyclic or dihedral over $\mathbb Q$ and $H$ has index four. If $H$ is a rotation subgroup it is normal and the order-four quotient has an involution. Otherwise the rotation group modulo its intersection with $H$ is cyclic of order four, and its element of order two normalizes $H$. On an elliptic common cover $H$ contains a negative-linear-part element and $T/(T\cap H)$ is abelian of order four. A nonidentity element of order two in this quotient lifts to a translation normalizing $H$, since its commutator with any reflection is twice the translation, in $H$. The two source involutions need not be the same.
+
+If several rational functions of the parameter must all become squares in the joint field, their elementary multiquadratic subcover has genus at most one. The union of the supports at which these functions have odd valuation has size at most four: a multiquadratic cover of degree $m$ has inertia two at every one of these $b$ places, hence $2g-2=m(b/2-2)$. We count geometric places, including infinity.
+
+The constant directions were handled in the common reduction. If $k=1$, the index three at infinity is impossible in genus one. In genus zero it belongs to a rotation subgroup with equal generator-orbit lengths on each transitive source fiber; the index three would divide four. Thus only $k=2,3$ remain. The following arguments also allow $A=B$.
+
+\paragraph{Quadratic directions.}
+Infinity is a double pole and there are two residual finite poles counted with multiplicity. If one map has two different finite poles, its deck involution fixes the unique double pole, so it is an affine reflection. Its fibers are even about the common root mean, which is constant; equality of the first three coefficients gives the same for the other row. If both have a finite double pole, the directions, having the same quadratic and linear coefficients, must be the same quadratic up to the common scalar, with the same double root. Move that root to zero. The two maps, after common scaling, have form $x^2+ax+b+d/x+e/x^2$ and the same form with $e'\ne e$. An involution fixing infinity again suffices. Otherwise each swaps zero and infinity, hence has form $c/x$ and $l/x$, respectively. Invariance gives $e=c^2$, $e'=l^2$, and $d=ac=al$, so $a=d=0$. Both rows are even in this case as well.
+
+Choose the common center and use the free parameter $S$ from the quadratic coefficient. The rows are
+\[
+    x^4-Sx^2+aS+b,\qquad x^4-Sx^2+a'S+b'.
+\]
+Strict unmarkedness excludes $a^2+b=0$ and the primed analogue. If $a,b\ne0$ the individual cover has four distinct branch places: infinity, $r_0=-b/a$, and the roots $r_1,r_2$ of $S^2-4aS-4b$. In particular the radical of $aS+b$ and the radical of $S^2-4aS-4b$ lie in the normal closure. The three finite nonzero roots satisfy $1/r_0=1/r_1+1/r_2$. If both maps have four places then their branch sets coincide by the multiquadratic bound. This reciprocal-sum relation singles out $r_0$ among the three, so both parameters $a,b$ coincide; this gives no proper line. If $b=0,a\ne0$, the fiber at zero is totally ramified. Only a genus-zero common cover is possible, and its cyclic/dihedral branch set has size at most three. The map has branch set $\{0,4a,\infty\}$. A second such map must have $a'=a$; a four-branch map cannot occur. An $a'=0$ fully split map has instead two different nonzero opposite finite branch values, so cannot occur here either.
+
+Finally if $a=0$ the constant is $b=k^2$, $k>0$ rational, since it is the square of a product of two rational roots. A split row has roots $\pm v,\pm k/v$ and $S\pm2k$ are squares. The three branch places are $\infty,\pm2k$. A second constant-product row would require the same $b$. For a four-branch row containing these three places, the opposite pair cannot be $r_1,r_2$ (their sum is $4a'\ne0$). Thus $r_0=\pm2k$, one of the other places is $\mp2k$, and the reciprocal-sum relation makes the last one $\pm k$, of the sign of $r_0$. The second row has constant term $\pm kS/4+k^2/2$. The minus sign is negative for $S>2k$ and $S=2k$ is a single level. With the plus sign, a product of two rational second-row roots has square $k(v+k/v)^2/4$. Thus $k$ must itself be a rational square, and we can scale to $k=1$.
+
+Write $z=v+1/v$ and choose second-row signed root representatives $r,s$ so $rs=z/2$. Then $(r+s)^2=(z+2)(z-1)$ and $(r-s)^2=(z-2)(z+1)$. At an ordinary level this forces $v^2-v+1$ and $v^2+v+1$ to be rational squares. In particular $v^4+v^2+1$ is a square and $E:y^2=x^3+x^2+x$ has a rational point of abscissa $v^2\ne0$. It does not: in the elementary two-isogeny descent the square-class image of $E$ has order one ($b=1$, and $x\ge0$); its dual is $y^2=x(x-3)(x+1)$ with square-class image exactly $\{1,-1,3,-3\}$, already supplied by rational two-torsion. The usual formula gives $2^{\mathrm{rank}}=1\cdot4/4=1$. Counting gives $\#E(\mathbb F_5)=\#E(\mathbb F_7)=8$, which excludes odd rational torsion. Its sole nonzero rational two-torsion point $(0,0)$ has no rational half since doubling to it requires $x=\pm1$, neither a rational point. Thus the necessary nonzero abscissa does not exist.
+
+\paragraph{Cubic directions.}
+Here infinity is an unramified pole, so neither deck involution fixes it: an invariant map has even local degree at a fixed point of its involution. Every nonaffine rational involution is $x\mapsto m+d/(x-m)$ with $d\in\mathbb Q^*$. Thus each ordinary row consists of two reciprocal pairs relative to its own center. In the coordinate about the first center its polynomial is $x^4+px^3+qx^2+dpx+d^2$. If the centers coincide, slope $p$ is nonconstant and equality of the linear coefficients forces equal reciprocal products, hence improperness. Otherwise apply a common rational affine source change making the centers zero and one, with products $d,e$, respectively. Take $p$ as parameter. The second row is
+\[
+ (x-1)^4+(p+4)(x-1)^3+(q+3p+6)(x-1)^2+e(p+4)(x-1)+e^2 .
+\]
+Matching the linear terms gives $q=2(e-1)+(e-d-3)p/2$. If $d+e=1$ the two polynomials coincide identically. If $d-e=1$ the quadratic in the first-row pair trace $h=x+d/x$ has a constant root (and hence a fixed quadratic source factor); similarly $d-e=-1$ gives a fixed second-row factor. These cases are excluded.
+
+The two first-row traces have sum $-p$, product $q-2d$. In the joint normal field the following two functions are squares:
+\[
+ A_0=p^2-4(q-2d),\qquad B_0=(q+2d)^2-4dp^2.
+\]
+The latter is $(h_1^2-4d)(h_2^2-4d)$. Define $C_0,D_0$ analogously with $(p,q,d)$ replaced by $(p+4,q+3p+6,e)$. Then $A_0=(p+4)(p+2(d-e+1))$ and $C_0=p(p+2(d-e+1))$ give three distinct branch places. Each of $B_0,D_0$ is a binary quadratic with two distinct roots: the respective discriminants are $64d(d+e-1)^2$ and $64e(d+e-1)^2$. A vanished leading coefficient means a simple branch at infinity, not a dropped point. Put $F=(d-e)^2-2d-2e+1$. At the three base places $p=0,-4,-2(d-e+1)$ the pairs $(B_0,D_0)$ evaluate to
+\[
+ (4(d+e-1)^2,16(e-1)^2),\quad
+ (16(d-1)^2,4(d+e-1)^2),\quad(F^2,F^2).
+\]
+If $F\ne0$ then each quadratic must meet at least one of these places to avoid five distinct branches, forcing $d=e=1$. There the two extra roots are $4/7$ and $-32/7$, so the union again has five places.
+
+If $F=0$, write $r=(d-e+1)/2$, so $d=r^2,e=(r-1)^2$ with $r\ne0,1$. At $p=-4r$ both polynomials are $(x-r)^4$, a totally ramified fiber since neither row has a fixed root. Take simultaneous coordinates $X=1/(x-r)$ and $z=-1/(p+4r)$ on source and target. The two root maps are now $z=R_i(X)$ with
+\[
+ R_i=\alpha_iX^4+2r(r-1)X^3+(2r-1)X^2+X,\qquad
+ (\alpha_1,\alpha_2)=(r^2(r-1),r(r-1)^2).
+\]
+This follows directly by multiplying the direction of each monic pencil by $X^4$. The common cover is now rational with dihedral group of order eight; every quartic map ramifies at both of the two finite reflection branch values, as well as at infinity. In particular the two unordered finite critical-value sets must agree. The elementary critical-value pairs are
+\[
+ \left\{-\frac{3r+1}{16r^2},-\frac1{4(r-1)}\right\},
+ \qquad
+ \left\{-\frac{3r-4}{16(r-1)^2},-\frac1{4r}\right\}.
+\]
+For example center each quartic by minus its cubic coefficient divided by four times its leading coefficient; the centered form is $\alpha_i Z^4+h_iZ^2+l_i$, whose two critical values are $l_i$ and $l_i-h_i^2/(4\alpha_i)$. Equivalently the squarefree part in $z$ of $\operatorname{disc}_X(R_i(X)-z)$ gives these values; see \texttt{short\_peer\_replay.py}. A collapse to one finite value would already contradict the preceding dihedral condition. The difference of the two displayed sums is
+\[
+ -\frac{3r^2-3r+1}{16r^2(r-1)^2}\ne0
+\]
+for every real $r\ne0,1$. This completes the proof for strictly unmarked quartics.
+
+\paragraph{Sharpness.}
+For $P_t=x^3-3x-t$, $Q_t=x^3-3x+t$, choose $a,b\in\mathbb Q$ satisfying $a^2+ab+b^2=3$ and put $t=-ab(a+b)$. The smooth conic has a rational point $(1,1)$ and its level function is nonconstant; outside finitely many exceptions the two triples are distinct and simple. Their common mean is zero and common variance is fixed, so a simultaneous affine equivalence has scale $\pm1$. This gives infinitely many inequivalent strictly unmarked cubic fibers.

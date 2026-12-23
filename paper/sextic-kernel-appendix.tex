@@ -1,0 +1,81 @@
+% Input as an appendix section. Requires amsmath and amssymb; needs no new macros.
+\section{The marked small-kernel comparison}
+\label{app:b6-small-kernels}
+On each side of the sextic pencil we have
+\[
+ E:\ v^2=F(u)=u^3+\alpha u^2+\beta u+\gamma^2,\qquad T=(0,\gamma).
+\]
+The coefficients \(\alpha,\gamma\) coincide on the two sides, while their \(\beta\)'s differ. A Galois-stable subgroup \(K\) of order at most six contains \(T\). When \(\gamma\ne0\), Section~\ref{sec:b6-rational-classification} proved that every point of \(K\) is rational. We test whether both subgroups can give the same normalized quotient with coefficients \((a_1,a_2,a_3,a_4,a_6)=(0,\alpha,0,H,D)\). This comparison uses the two maps directly; it does not presume that a common factor of dual isogenies descends to the original rational coordinates.
+
+For one representative of each nonzero inverse pair in \(K\), let \(h\) be its abscissa and \(m=1\) at a point of order two, \(m=2\) otherwise. The normalized quotient coefficients, by V\'elu's formulas (C.\ R.\ Acad.\ Sci.\ Paris A \textbf{273} (1971), 238--241), are
+\begin{equation}\label{eq:b6-velu}
+ \begin{aligned}\tau_h&=mF'(h),& \omega_h&=4F(h)+h\tau_h,\\
+ H&=\beta-5\sum_h\tau_h,& D&=\gamma^2-4\alpha\sum_h\tau_h-7\sum_h\omega_h .\end{aligned}
+\end{equation}
+
+\paragraph{A non-2-torsion mark.}
+When \(\gamma\ne0\), all possible \((|K|,\operatorname{ord}T)\) are
+\((3,3)\), \((4,4)\), \((5,5)\), \((6,3)\), and \((6,6)\); each \(K\) is cyclic. Set \(s=\beta/(2\gamma)\) and \(j=u(2T)=s^2-\alpha\). If \(j\ne0\), the line through \(T,2T\) has slope \(l=-s-2\gamma/j\) and \(u(3T)=l^2-s^2\). The following table gives all models up to rational scaling of weights \((\alpha,\gamma,\beta,H,D)=(2,3,4,4,6)\), apart from a specified chart with \(\alpha=0\). In the last column an asterisk denotes an abscissa of a point of order two.
+\[
+\begin{array}{c|ccc|l}
+ \text{type}&\alpha&\gamma&\beta&\text{abscissae of inverse pairs}\\ \hline
+ I\ (3,3)&1&z&2z&0\\
+ II\ (4,4)&1+z&z&2z&0,(-z)^*\\
+ III\ (5,5)&z^2+2z-1&(2z-1)/2&z(2z-1)&0,1-2z\\
+ IV\ (6,3)&z^2&z-1&2z(z-1)&0,(-1)^*,2(1-z)\\
+ V\ (6,6)&z^2+2z-2&z^2-1&2z(z^2-1)&0,2(1-z),(1-z^2)^*
+\end{array}
+\]
+For \(I\), \(j=0\); scale by \(s\) if it is nonzero. For \(II\), \(-\gamma-sj=0\) so \(s\ne0\), and scaling by \(s\) gives the second row. For \(III\), \(j=l^2-s^2\); take the nonzero scale \(\lambda=s+l\) and \(z=s/\lambda\). For \(IV\) the curve is \(v^2=u^3+(su+\gamma)^2\); the kernel has a rational point \((h,0)\) of order two. Put \(\lambda=(sh+\gamma)/h\); then \(h=-\lambda^2\), and \(z=s/\lambda\) gives the fourth row. For \(V\), \(3T\) has order two, whence \(\gamma=-l(l^2-s^2)\) and \(j=2l(l-s)\). Take the nonzero scale \(l\) and \(z=s/l\). These derivations give necessary models even at exceptional values of the parameter; singular specializations are not elliptic curves.
+
+For \(\alpha\ne0\) the three invariants to compare are
+\[
+  (\gamma^2/\alpha^3,\ H/\alpha^2,\ D/\alpha^3).
+\]
+Set \(b=\beta/\alpha^2\); equality of \(b\) is forbidden. For each unordered model pair \(i,j\), use independent variables \(z,w\). Clear denominators in the invariant differences, yielding \(P_1,P_2,P_3\in\mathbb Q[z,w]\). Write \(B\) for the numerator of \(b_i(z)-b_j(w)\). Repeatedly divide all the \(P\)'s by \(\gcd(P_1,P_2,P_3,B)\) when nonconstant: no admissible pair lies on the removed factor. No common component of the remaining three equations survives. Take the gcd of all nonzero pairwise resultants in \(w\). Its rational \(z\)-roots are as follows, before rejecting singularities or zero \(\alpha\gamma\). A dash means the empty set; entries below the diagonal are omitted.
+\[
+\begin{array}{c|ccccc}
+ &I&II&III&IV&V\\\hline
+ I&-&0&0&0,4/27&0\\
+ II&&-1&-1,0&-1,0&-1,0\\
+ III&&&1/2&1/2&1/2\\
+ IV&&&&0,3/2&0,1\\
+ V&&&&&-
+\end{array}
+\]
+Every entry is already singular or has \(\alpha\gamma=0\) on its \emph{first} model. This can be checked from the discriminants of \(F\), in row order, up to nonzero rational factors:
+\[
+ \begin{gathered}z^3(27z-4),\quad z^4(4z-1),\quad
+ (2z-1)^5(4z^2+18z-11),\\
+ (z-1)^3(z+3)(2z-3)^2,\quad
+ (z-1)^6(z+1)^2(4z-5).\end{gathered}
+\]
+If \(\alpha=0\), \(III,V\) require a rational root of \(z^2+2z-1\) or \(z^2+2z-2\), respectively. In \(I\), \(s=\beta=0\) and \(D/\gamma^2=-27\); in \(IV\), \(z=\beta=0\) and \(D/\gamma^2=-594\); in \(II\), \(z=-1\) and \(D/\gamma^2=-34\). These distinguish different types, and within type \(II\) the rational \(s\) is fixed by \(s^3=-\gamma\), hence so is \(\beta=2\gamma s\). No distinct-\(\beta\) pairing remains for \(\gamma\ne0\).
+
+\paragraph{A 2-torsion mark.}
+Now \(\gamma=0\), \(T=(0,0)\), and only stability, not rationality of all points of \(K\), is assumed. The possible groups are \(2\), the full \(4_V=E[2]\), \(4_C\) cyclic of order four, and \(6\) cyclic. For \(\alpha\ne0\), work with \(b=\beta/\alpha^2\), \(H/\alpha^2,D/\alpha^3\), and abscissae divided by \(\alpha\); no square root of \(\alpha\) is required. The complete table is
+\[
+\begin{array}{c|c|c|c}
+ &b&H/\alpha^2&D/\alpha^3\\\hline
+ 2&z&-4z&-4z\\
+ 4_V&z&16z-5&3-16z\\
+ 4_C&z^2&-4z(11z+5)&-4z(4z+1)(7z+4)\\
+ 6&16z/J^2&-16M/J^2&-64N/J^3
+\end{array}
+\]
+Here \(J=z^2-6z-3\), \(M=5z^3+5z^2-21z+15\), and \(N=(z^2+10z-19)(z^3-z^2+2z-1)\). For \(4_V\) sum \eqref{eq:b6-velu} over all roots of \(F\). For \(4_C\) the points above \(T\) in \(K\) are an inverse pair, so their common abscissa \(h\) is rational. Duplication gives \((h^2-\beta)^2=0\); take \(z=h/\alpha\). For order six the order-three subgroup has rational abscissa \(h\ne0\), and adding \(T\) gives abscissa \(\beta/h\). The 3-division equation gives \(3h^4+4\alpha h^3+6\beta h^2-\beta^2=0\); take \(z=\beta/h^2\) to get \(h/\alpha=4/J\). This proves exhaustiveness of the table.
+
+Compare the two quotient invariants, removing common factors with equal \(b\) as above. The two-polynomial resultant has rational first-coordinate roots as follows:
+\[
+\begin{array}{c|cccc}
+ &2&4_V&4_C&6\\\hline
+ 2&-&1/4&0,1/4,81/196&0,1/4\\
+ 4_V&&-&1/4&1/4\\
+ 4_C&&&-&-1/2,0\\
+ 6&&&&1
+\end{array}
+\]
+Rejecting singular source cubics leaves only \(2,4_C\), with \((z,w)=(81/196,1/14)\); the two \(b\)'s are \(81/196,1/196\). This is a necessary quotient match, not a claim that the rational fibres split. For \(\alpha=0\) the \(2\) and \(4_V\) types give respectively \((H,D)=(-4\beta,0),(16\beta,0)\), and \(4_C\) gives \(\beta=h^2,\ (H,D)=(-44h^2,-112h^3)\) with \(h\ne0\). Type \(6\) would need \(J=0\) rationally. Therefore the only distinct-\(\beta\) pairing at \(\alpha=0\) is \(2,4_V\). The conclusion in either chart is precisely that the map degrees must be two and four.
+
+\paragraph{Exact reproducibility.}
+The SymPy certificates generate the quotient coefficients directly from \eqref{eq:b6-velu}, compute the resultants over \(\mathbb Q\), and record their factorizations. The modular audit also supplies, for each nonlinear factor, a prime where its primitive leading coefficient stays nonzero and the reduction has no root. An independent PARI/GP calculation, \texttt{independent.gp}, instead builds the quotient from a generic point generator (the non-2-torsion cases) or the stable kernel polynomial (the 2-torsion cases), using \texttt{ellisogeny} over \(\mathbb Q(z)\). It verifies the exact orders of the generic generators by symbolic group multiplication and repeats the resultant calculation without reading any SymPy output. Both computations give the two tables above; neither uses a search bound on rational parameters.

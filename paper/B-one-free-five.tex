@@ -1,0 +1,54 @@
+\subsection{The intermediate convention: two moving rows, at least one free}
+Suppose both rows move and at least one has no fixed root, without assuming this of both. The uniform finiteness threshold for proper completely rational split parameters is $n=5$. Indeed $n\ge7$ follows from unrestricted finiteness; the classification at six has positive-dimensional moving examples only when both rows have fixed factors. It remains to treat five. At four the rows
+\[
+ x^4-Sx^2+1/4,\qquad (x^2-1)(x^2-S+1)
+\]
+split properly for infinitely many $S=u^2+1/(4u^2)$: their roots are $\pm u,\pm1/(2u)$ and $\pm1,\pm(u-1/(2u))$. The first row is free, the second is not. A stationary second row is not covered by this convention.
+
+\paragraph{Reductions.}
+Assume infinitely many proper split quintic fibres; let the free row have root map $f$ of degree five, and let the other reduced root map be $g$, of degree $d$. The joint rational splitting cover cannot have genus zero because $5$ does not divide any permitted group order. In genus one its group is translations $T$ and their negative-linear-part coset, with $|T|=5$ or $10$ by rational torsion. Each intermediate projective line has a stabilizer containing a negative-linear-part element, hence $d$ divides $|T|$. Thus $d=1,2,5$; the strictly free case already handles $d=5$. Equal directions have contact excess five, impossible, and two nonzero constant directions would give two free rows. In the remaining cases let $k$ be the common nonconstant directional degree and let $r=5-k$ be the common index at source infinity, unchanged by fixed-factor cancellation. All common inertia indices divide two, so $r=1,2$. Distinct directions give contact order five, in reciprocal maps at this source point, after a simultaneous affine parameter change.
+
+\paragraph{A double pole.}
+Here $d=2$ and $g$ is a polynomial. As in the free quintic proof, the degree-five root map $f$ is the abscissa of a cyclic-five quotient, with the source double pole chosen at $P_0$ of order five, in Tate form over $\mathbb Q$. Its pole image was normalized to infinity. In the source coordinate $z=1/x$, where $x(P_0)=0$ is the Tate abscissa, the monic denominator is $D=z(z-1/b)^2$ for $b\in\mathbb Q^*$. This source normalization is affine in the original source coordinate since it preserves the chosen pole, and the normalization of the target is affine as well. The contact gives $f-g=O(1/z)$, so $g$ is the polynomial part of $f$. The abscissa chord formula in the preceding section gives
+\[
+  g=b^2z^2+(b^2-b)z-b,\qquad D(f-g)=b z^2-z/b+b^{-2}.
+\]
+The coefficient-line condition imposes more than contact: at the unique improper target $s$, the maps $f-s,g-s$ have the same numerator before fixed-factor cancellation, and their unreduced denominators differ by a nonzero constant. Since the first row is free, this gives $D(f-g)=\lambda(g-s)$ with $\lambda\ne0$. The linear/quadratic coefficient determinant is instead $-b(b^2-b+1)\ne0$. This excludes the double-pole case.
+
+\paragraph{A common marked point for two normalized quotients.}
+Now $r=1$ and the excess four saturates the differential bound. Scale the target so $f,g\sim x$ at infinity. The target infinity cannot be one of the four branch values of the genus-one normal cover: as both source indices there are one, both pullback quadratic differentials would then have a common simple pole, bounding their quotient degree by three. Their pullbacks have no zeros and have disjoint polar divisors of degree four. Let $\eta$ be the monic quartic whose four roots are the finite branch values. Put
+\[
+    U_i=\eta(f_i)/f_i'^2 ,\quad (f_1,f_2)=(f,g).
+\]
+These are squarefree monic quartics. Indeed a finite source point above a branch value gives a simple zero when unramified, and a unit when ramified with index two. A pole over target infinity is unramified (the target infinity is not branched), hence contributes neither zero nor pole at any finite source point. At infinity $U_i\sim x^4$. Saturation gives a nonzero constant difference: the quotient of pullbacks differs from one to exact order four at infinity. A common translation yields $U_i=x^4+p x^2+q x+r_i$.
+
+On $E_i:y^2=U_i$ let $+\infty$ be the origin and $T_i=-\infty$ the second point. The maps
+\[
+ \Phi_i:E_i\longrightarrow E_0:\ v^2=\eta(t),
+ \qquad (x,y)\longmapsto(f_i(x),f_i'(x)y)
+\]
+are rational isogenies of degrees $5,d$; they send both infinities to the corresponding target infinities and preserve the common normalized differential. The coordinate change $u=2(y+x^2)+p$, $v=2ux+q$ identifies both sources with
+\[
+       v^2=u^3+A u^2+B_i u+q^2,\qquad
+       A=-2p,\quad B_i=p^2-4r_i,\quad T_i=(0,-q),\quad du/v=dx/y.
+\]
+Because $5$ and $d$ are coprime, $L=E_1\times_{E_0}E_2$ is a connected elliptic curve with origin $(O,O)$: the two finite geometric function-field extensions have coprime degrees and are linearly disjoint (equivalently, the two isogenies are geometric Galois and their common subextension is trivial). The projections $\psi_d:L\to E_1$, $\psi_5:L\to E_2$ have degrees $d,5$. Endow $L$ with the common pullback differential. In Weierstrass coordinates on $L$ with $a_1=a_3=0,a_2=A$ and this differential, the two targets are exactly the normalized quotient coordinates: a Weierstrass isomorphism preserving $a_1,a_2,a_3$ and the differential is the identity. The point $R=(T_1,T_2)$ has equal finite abscissas and equal ordinates in its two images. Thus for $h=X_5-X_d$, the difference of the two normalized abscissa functions on $L$, either $h$ has a multiple zero or $h$ vanishes at a two-torsion point. In fact the ordinate map in normalized coordinates is $Y_i=Y\,X_i'(x)$, so $h'(x(R))=0$ unless $Y(R)=0$. Neither image is a pole. A simultaneous affine coordinate shift or scaling, and a simultaneous quadratic twist, preserves this necessary geometric condition.
+
+The order-five kernel becomes pointwise rational after at most a quadratic twist. To see this directly, choose an ordinary completely split rational level $t$ with $\eta(t)\ne0$. Over $(t,\sqrt{\eta(t)})$ the source $x$-coordinates are rational, and the ordinates are $\sqrt{\eta(t)}/f'(x)$. A Galois element acts on every preimage either trivially, or by the source hyperelliptic involution $T_1-P$. Taking differences gives the same sign on the whole kernel of $\Phi_1$. Projection to $E_1$ identifies the kernel of $\psi_5$ with that of $\Phi_1$. Twist by this quadratic character. If $d=2$ its unique nonidentity kernel point is rational independently. Passing to the completed-square Tate form of this twisted common $L$ uses a common coordinate change also on the two normalized quotients; the equality of both coordinates, or the stated zero conditions, is invariant under such a change.
+
+\paragraph{A short exact elimination.}
+In the Tate-five model write
+\[
+ F=x^3+(b^2-6b+1)x^2/4+b(b-1)x/2+b^2/4,\qquad
+ H=\sum_{j\in\{0,b\}}\left(\frac{2F'(j)}{x-j}+\frac{4F(j)}{(x-j)^2}\right).
+\]
+Here $b\ne0$ is rational and $X_5=x+H$. Write $N=x^2(x-b)^2 H$. If $d=1$, $X_1=x$. Up to nonzero constants the discriminant of $N$ and the resultant of $N$ with $F$ are respectively $b^{13}(b^2+11b-1)$ and $b^{14}(b^2+1)$; neither can vanish. If $d=2$, let $e$ be the abscissa of the nonidentity rational kernel point, $F(e)=0$. The quotient abscissa is $X_2=x+F'(e)/(x-e)$. Put
+\[
+ M=4((x-e)N-F'(e)x^2(x-b)^2),\qquad G(e)=4F(e).
+\]
+The necessary alternatives are $\operatorname{disc}_xM=0$ or $\operatorname{Res}_x(M,4F)=0$. Taking the resultant of each with $G(e)$ in $e$ gives, up to nonzero constants,
+\[
+ b^{65} H_{14}(b),\qquad
+ b^{48}(b^2-11b-1)^2 H_8(b),
+\]
+where $H_j$ is a monic integral polynomial of degree $j$, of constant term $-1$ and $+1$ respectively. The two evaluations $H_{14}(1),H_{14}(-1)$ are $101681536,-101681536$; $H_8(1)=H_8(-1)=10827$. Thus no rational root is possible. The determinant instructions above, full coefficients and independent replay are recorded with \texttt{one\_free\_five.py} and its log. Any degeneration of the generic degree still has zero resultant in the presence of the required finite common root (use the homogeneous resultant). This finishes all degrees $d$ and proves the intermediate threshold.
